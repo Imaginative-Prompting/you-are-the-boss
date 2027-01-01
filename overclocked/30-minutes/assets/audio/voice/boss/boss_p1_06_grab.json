@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Let's take this offline.",
+  "seconds": 1.632,
+  "words": [
+    [
+      "Let's",
+      0.06,
+      0.3
+    ],
+    [
+      "take",
+      0.38,
+      0.46
+    ],
+    [
+      "this",
+      0.54,
+      0.7
+    ],
+    [
+      "offline.",
+      0.78,
+      1.632
+    ]
+  ],
+  "trimmed_lead_s": 0.18
+}

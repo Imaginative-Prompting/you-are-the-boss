@@ -1,0 +1,83 @@
+{
+  "voice": "roger",
+  "text": "Behold the next architecture. One hundred thirty five kilowatts. Four times the frames. Zero headcount.",
+  "seconds": 6.733,
+  "words": [
+    [
+      "Behold",
+      0.067,
+      0.547
+    ],
+    [
+      "the",
+      0.587,
+      0.627
+    ],
+    [
+      "next",
+      0.867,
+      1.107
+    ],
+    [
+      "architecture.",
+      1.187,
+      2.027
+    ],
+    [
+      "One",
+      2.227,
+      2.387
+    ],
+    [
+      "hundred",
+      2.467,
+      2.627
+    ],
+    [
+      "thirty",
+      2.787,
+      2.947
+    ],
+    [
+      "five",
+      3.027,
+      3.187
+    ],
+    [
+      "kilowatts.",
+      3.267,
+      3.987
+    ],
+    [
+      "Four",
+      4.147,
+      4.307
+    ],
+    [
+      "times",
+      4.387,
+      4.707
+    ],
+    [
+      "the",
+      4.787,
+      4.867
+    ],
+    [
+      "frames.",
+      5.107,
+      5.507
+    ],
+    [
+      "Zero",
+      5.667,
+      5.987
+    ],
+    [
+      "headcount.",
+      6.067,
+      6.733
+    ]
+  ],
+  "trimmed_lead_s": 0.013
+}

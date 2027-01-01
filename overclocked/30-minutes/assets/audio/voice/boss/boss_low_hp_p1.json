@@ -1,0 +1,68 @@
+{
+  "voice": "roger",
+  "text": "Careful. Push me past fifty percent and the thermal limiters come off.",
+  "seconds": 4.451,
+  "words": [
+    [
+      "Careful.",
+      0.047,
+      0.807
+    ],
+    [
+      "Push",
+      1.087,
+      1.247
+    ],
+    [
+      "me",
+      1.327,
+      1.487
+    ],
+    [
+      "past",
+      1.607,
+      1.727
+    ],
+    [
+      "fifty",
+      1.807,
+      2.047
+    ],
+    [
+      "percent",
+      2.127,
+      2.607
+    ],
+    [
+      "and",
+      2.767,
+      2.847
+    ],
+    [
+      "the",
+      2.927,
+      3.007
+    ],
+    [
+      "thermal",
+      3.087,
+      3.327
+    ],
+    [
+      "limiters",
+      3.407,
+      3.807
+    ],
+    [
+      "come",
+      3.887,
+      3.967
+    ],
+    [
+      "off.",
+      4.047,
+      4.451
+    ]
+  ],
+  "trimmed_lead_s": 0.113
+}

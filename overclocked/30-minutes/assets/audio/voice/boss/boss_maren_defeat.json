@@ -1,0 +1,73 @@
+{
+  "voice": "roger",
+  "text": "Fine, Maren... keep the chair. Just do not auction the alligator grain jacket!",
+  "seconds": 6.285,
+  "words": [
+    [
+      "Fine,",
+      0.186,
+      0.746
+    ],
+    [
+      "Maren...",
+      0.906,
+      1.666
+    ],
+    [
+      "keep",
+      1.946,
+      2.106
+    ],
+    [
+      "the",
+      2.186,
+      2.266
+    ],
+    [
+      "chair.",
+      2.346,
+      2.986
+    ],
+    [
+      "Just",
+      3.306,
+      3.546
+    ],
+    [
+      "do",
+      3.666,
+      3.786
+    ],
+    [
+      "not",
+      3.866,
+      4.266
+    ],
+    [
+      "auction",
+      4.346,
+      4.666
+    ],
+    [
+      "the",
+      4.746,
+      4.826
+    ],
+    [
+      "alligator",
+      4.906,
+      5.306
+    ],
+    [
+      "grain",
+      5.466,
+      5.706
+    ],
+    [
+      "jacket!",
+      5.786,
+      6.285
+    ]
+  ],
+  "trimmed_lead_s": 0.054
+}

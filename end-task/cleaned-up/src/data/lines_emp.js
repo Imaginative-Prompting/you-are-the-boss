@@ -1,0 +1,118 @@
+// Extra spoken lines for the employees (s92). src/systems/banter.js merges them into def.lines at start; s90 records them.
+// Keys as in the employee files: exhausted, lowhp (below a third), land (they hit you), phase2 (first words to the paperclip).
+// `after_<id>` = said out loud into the silence when <id> has just gone dark; `alone` = the last one left in the call
+// `meeting` = what they say out loud in the call while somebody else is fighting. For the ear: short, dry, no digits.
+const X = {
+  intern: {
+    exhausted: ['Is there a break room on this floor?', 'I need a minute. And a chair.'],
+    lowhp: ['Can I finish this from home?'],
+    land: ['Sorry! Was that okay?', 'I did it! Did anybody see that?'],
+    phase2: ['That was not in the onboarding.'],
+  },
+  sales: {
+    after_intern: ['Who was that?'],
+    exhausted: ['Quick pause. Not a discount.', 'Let me catch my breath on that price.'],
+    lowhp: ['Okay. What would it take?', 'This is my final offer. Final-ish.'],
+    land: ['And that is just the demo.', 'You felt the value there, right?'],
+    phase2: ['I can absolutely sell that.'],
+    meeting: ['Close him, Kevin. Close him.', 'Who is Kevin?'],
+  },
+  rhonda: {
+    after_sales: ['He still owes me a forecast.'],
+    exhausted: ['Can we move this to next week?', 'I need to rebaseline my energy.'],
+    lowhp: ['I am flagging a small risk.', 'This is trending red.'],
+    phase2: ['That is a change request.'],
+    meeting: ['Can somebody take notes on this?', 'I have a hard stop after Bradley.', 'We are already two people over.'],
+  },
+  helpdesk: {
+    after_rhonda: ['She scheduled her emails. They keep coming.'],
+    exhausted: ['Please hold.', 'All our Dales are currently busy.'],
+    lowhp: ['I am escalating this. To anybody.'],
+    land: ['Did that resolve your issue?'],
+    phase2: ['Oh no. It is offering to help.'],
+    meeting: ['Has he tried dodging off and on again?', 'That chair is out of warranty.', 'I had a ticket open for this.'],
+  },
+  hr: {
+    after_helpdesk: ['He never took a day off. I filed a complaint.'],
+    exhausted: ['I am taking a moment. It is on the calendar.'],
+    lowhp: ['This is no longer constructive.'],
+    land: ['That was feedback.', 'Growth can hurt, Will.'],
+    phase2: ['We talked about boundaries, Will.', 'There is a form for that. I think.'],
+    meeting: ['That goes in his file.', 'Everybody breathe. Not you, Bradley.', 'That chair was never risk assessed.', 'Use I statements, Dale!'],
+  },
+  marketing: {
+    after_hr: ['So who do we report this to?'],
+    exhausted: ['We will be right back after this.'],
+    lowhp: ['The numbers are soft. The story is great.'],
+    land: ['Brand impact.', 'That is what we call reach.'],
+    phase2: ['Finally. A rebrand.'],
+    meeting: ['The lighting is fantastic, by the way.', 'Can he do that again, but bigger?', 'I love it. It tests terribly.', 'Please tell me somebody is filming this.'],
+  },
+  accountant: {
+    after_sales: ['His last expense report just says yes.'],
+    after_marketing: ['Forty percent of the budget just went dark.'],
+    exhausted: ['I am briefly out of funds.'],
+    lowhp: ['I am in the red. I am never in the red.'],
+    land: ['Paid.', 'That one was overdue.'],
+    phase2: ['Who approved a paperclip?'],
+    meeting: ['That window was eighteen thousand dollars.', 'And that was the other window.', 'I am writing off Bradley.', 'He only does the big one when he is behind.'],
+  },
+  copyroom: {
+    after_accountant: ['She let me keep the extra staples.'],
+    exhausted: ['Warming up. Give it ninety seconds.'],
+    lowhp: ['I have been jammed worse than this.'],
+    land: ['Collated.', 'Both sides.'],
+    phase2: ['A paperclip. I am a stapler person.'],
+    meeting: ['He hits like paper tray two.', 'Why do they all keep dodging? Just stand there.', 'I could lift him.', 'Somebody has to staple Rhonda back.'],
+  },
+  legal: {
+    after_copyroom: ['Who has the original?'],
+    exhausted: ['I request a short recess.'],
+    lowhp: ['I would now consider a settlement.'],
+    land: ['Let the record show that.', 'See attached.'],
+    phase2: ['That is not the man I have a contract with.'],
+    meeting: ['For the record, I did not see that.', 'Technically, that was a workplace accident.', 'I would have parried that.', 'Nobody say anything. He is good at pauses.'],
+  },
+  sysadmin: {
+    after_helpdesk: ['There is no tier three.'],
+    after_legal: ['Can we say things now?'],
+    exhausted: ['I am at a hundred percent. That is bad.'],
+    lowhp: ['I do not have a backup for this.'],
+    land: ['Logged.', 'You are not authorized to block that.'],
+    phase2: ['I uninstalled you. Twice.'],
+    meeting: ['I set up that chair. I know what it can take.', 'Somebody is not on mute. It is Skip.', 'He is waiting for the roll. Do not roll.', 'I have read his mail. I am not impressed.'],
+  },
+  remote: {
+    after_sysadmin: ['My robot is asking for an administrator.'],
+    exhausted: ['My battery is fine. It is me.'],
+    lowhp: ['I am losing you. Or I am losing.'],
+    land: ['Reproduced.', 'Severity one.'],
+    phase2: ['Oh, that is new. Steps to reproduce?'],
+    meeting: ['Wait, for me it is still Kevin.', 'Can you all see my robot?', 'That is a known bug. I filed it.', 'He does it slower the second time.', 'You are all frozen. Or very calm.'],
+  },
+  assistant: {
+    after_intern: ['He brought me a coffee. It was the right one.'],
+    after_sysadmin: ['I did say thank you. It took me nineteen years.'],
+    after_remote: ['I never had the heart to end his meeting.'],
+    alone: ['Well. Just the two of us, then.'],
+    exhausted: ['One moment, please.'],
+    lowhp: ['I will have to move my four o\'clock.'],
+    land: ['I wrote that move, Will.', 'You had this in your calendar.'],
+    phase2: ['There you are. The memos were always too helpful.'],
+    meeting: ['He always does it twice.', 'He holds his breath before the big one.', 'He has a four o\'clock. He will not make it.', 'I can wait.', 'That was my favorite desk.'],
+  },
+  nightguard: {
+    exhausted: ['Long shift.'],
+    lowhp: ['I have had worse Tuesdays.'],
+    land: ['Mind your head, sir.', 'This way out, sir.'],
+    phase2: ['Evening, sir. Evening, paperclip.', 'Working late again, sir?'],
+  },
+  attorney: {
+    exhausted: ['The defense rests.'],
+    lowhp: ['We will appeal.'],
+    phase2: ['Objection. To all of that.'],
+    meeting: ['I am billing for this.'],
+  },
+};
+export default X;
+export const meeting = Object.fromEntries(Object.entries(X).filter(([, v]) => v.meeting).map(([k, v]) => [k, v.meeting]));

@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Six orbital halos! Parallelize your exit!",
+  "seconds": 3.766,
+  "words": [
+    [
+      "Six",
+      0.279,
+      0.599
+    ],
+    [
+      "orbital",
+      0.679,
+      1.079
+    ],
+    [
+      "halos!",
+      1.159,
+      1.999
+    ],
+    [
+      "Parallelize",
+      2.199,
+      2.919
+    ],
+    [
+      "your",
+      3.039,
+      3.159
+    ],
+    [
+      "exit!",
+      3.399,
+      3.766
+    ]
+  ],
+  "trimmed_lead_s": 0.041
+}

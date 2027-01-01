@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Remember nineteen ninety three? Three pancakes, one napkin, zero competitors!",
+  "seconds": 5.256,
+  "words": [
+    [
+      "Remember",
+      0.019,
+      0.419
+    ],
+    [
+      "nineteen",
+      0.499,
+      0.819
+    ],
+    [
+      "ninety",
+      0.859,
+      1.139
+    ],
+    [
+      "three?",
+      1.459,
+      1.859
+    ],
+    [
+      "Three",
+      1.939,
+      2.179
+    ],
+    [
+      "pancakes,",
+      2.299,
+      2.939
+    ],
+    [
+      "one",
+      3.059,
+      3.219
+    ],
+    [
+      "napkin,",
+      3.339,
+      3.939
+    ],
+    [
+      "zero",
+      4.019,
+      4.339
+    ],
+    [
+      "competitors!",
+      4.539,
+      5.256
+    ]
+  ],
+  "trimmed_lead_s": 0.061
+}

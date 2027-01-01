@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Behold the golden wafer! Cleaved at two nanometers!",
+  "seconds": 4.591,
+  "words": [
+    [
+      "Behold",
+      0.347,
+      0.72
+    ],
+    [
+      "the",
+      0.8,
+      0.88
+    ],
+    [
+      "golden",
+      1.04,
+      1.52
+    ],
+    [
+      "wafer!",
+      1.6,
+      2.32
+    ],
+    [
+      "Cleaved",
+      2.48,
+      2.88
+    ],
+    [
+      "at",
+      2.96,
+      3.2
+    ],
+    [
+      "two",
+      3.36,
+      3.52
+    ],
+    [
+      "nanometers!",
+      3.68,
+      4.591
+    ]
+  ],
+  "trimmed_lead_s": 0.0
+}

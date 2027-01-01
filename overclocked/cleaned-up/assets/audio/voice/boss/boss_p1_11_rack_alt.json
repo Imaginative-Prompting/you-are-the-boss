@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Ship it today! Three liquid monoliths, express delivery!",
+  "seconds": 4.396,
+  "words": [
+    [
+      "Ship",
+      0.178,
+      0.338
+    ],
+    [
+      "it",
+      0.418,
+      0.498
+    ],
+    [
+      "today!",
+      0.778,
+      1.258
+    ],
+    [
+      "Three",
+      1.458,
+      1.698
+    ],
+    [
+      "liquid",
+      1.858,
+      2.178
+    ],
+    [
+      "monoliths,",
+      2.258,
+      3.018
+    ],
+    [
+      "express",
+      3.138,
+      3.618
+    ],
+    [
+      "delivery!",
+      3.698,
+      4.396
+    ]
+  ],
+  "trimmed_lead_s": 0.062
+}

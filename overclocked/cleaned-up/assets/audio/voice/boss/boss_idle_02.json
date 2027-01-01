@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Are we shipping today, or scheduling a pre meeting?",
+  "seconds": 3.403,
+  "words": [
+    [
+      "Are",
+      0.134,
+      0.147
+    ],
+    [
+      "we",
+      0.227,
+      0.307
+    ],
+    [
+      "shipping",
+      0.467,
+      0.787
+    ],
+    [
+      "today,",
+      1.067,
+      1.427
+    ],
+    [
+      "or",
+      1.507,
+      1.747
+    ],
+    [
+      "scheduling",
+      1.987,
+      2.467
+    ],
+    [
+      "a",
+      2.52,
+      2.574
+    ],
+    [
+      "pre",
+      2.627,
+      2.787
+    ],
+    [
+      "meeting?",
+      2.867,
+      3.403
+    ]
+  ],
+  "trimmed_lead_s": 0.013
+}

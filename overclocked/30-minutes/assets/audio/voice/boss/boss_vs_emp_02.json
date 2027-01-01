@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Design? We have one color: emerald. You are redundant.",
+  "seconds": 5.01,
+  "words": [
+    [
+      "Design?",
+      0.526,
+      0.676
+    ],
+    [
+      "We",
+      1.156,
+      1.236
+    ],
+    [
+      "have",
+      1.316,
+      1.476
+    ],
+    [
+      "one",
+      1.556,
+      1.716
+    ],
+    [
+      "color:",
+      1.796,
+      2.596
+    ],
+    [
+      "emerald.",
+      2.676,
+      3.396
+    ],
+    [
+      "You",
+      3.636,
+      3.876
+    ],
+    [
+      "are",
+      3.956,
+      4.036
+    ],
+    [
+      "redundant.",
+      4.116,
+      5.01
+    ]
+  ],
+  "trimmed_lead_s": 0.044
+}

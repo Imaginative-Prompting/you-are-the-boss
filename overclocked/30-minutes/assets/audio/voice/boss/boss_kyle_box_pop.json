@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "There goes the retail packaging! Collector edition ruined!",
+  "seconds": 3.959,
+  "words": [
+    [
+      "There",
+      0.24,
+      0.48
+    ],
+    [
+      "goes",
+      0.56,
+      0.72
+    ],
+    [
+      "the",
+      0.8,
+      0.88
+    ],
+    [
+      "retail",
+      1.0,
+      1.28
+    ],
+    [
+      "packaging!",
+      1.36,
+      2.08
+    ],
+    [
+      "Collector",
+      2.24,
+      2.72
+    ],
+    [
+      "edition",
+      2.8,
+      3.2
+    ],
+    [
+      "ruined!",
+      3.44,
+      3.959
+    ]
+  ],
+  "trimmed_lead_s": 0.0
+}

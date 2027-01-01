@@ -1,0 +1,23 @@
+{
+  "voice": "roger",
+  "text": "Ship it today!",
+  "seconds": 1.185,
+  "words": [
+    [
+      "Ship",
+      0.128,
+      0.288
+    ],
+    [
+      "it",
+      0.368,
+      0.448
+    ],
+    [
+      "today!",
+      0.528,
+      1.185
+    ]
+  ],
+  "trimmed_lead_s": 0.032
+}

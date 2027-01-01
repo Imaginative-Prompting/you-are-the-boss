@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Nobody bows during an earnings call!",
+  "seconds": 2.318,
+  "words": [
+    [
+      "Nobody",
+      0.16,
+      0.56
+    ],
+    [
+      "bows",
+      0.64,
+      0.96
+    ],
+    [
+      "during",
+      1.04,
+      1.28
+    ],
+    [
+      "an",
+      1.36,
+      1.44
+    ],
+    [
+      "earnings",
+      1.52,
+      1.76
+    ],
+    [
+      "call!",
+      1.84,
+      2.318
+    ]
+  ],
+  "trimmed_lead_s": 0.0
+}

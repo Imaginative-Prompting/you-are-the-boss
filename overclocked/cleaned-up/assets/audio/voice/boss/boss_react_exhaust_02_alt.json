@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Panic rolling does not scale.",
+  "seconds": 2.26,
+  "words": [
+    [
+      "Panic",
+      0.042,
+      0.362
+    ],
+    [
+      "rolling",
+      0.442,
+      0.922
+    ],
+    [
+      "does",
+      1.042,
+      1.162
+    ],
+    [
+      "not",
+      1.242,
+      1.482
+    ],
+    [
+      "scale.",
+      1.562,
+      2.26
+    ]
+  ],
+  "trimmed_lead_s": 0.118
+}

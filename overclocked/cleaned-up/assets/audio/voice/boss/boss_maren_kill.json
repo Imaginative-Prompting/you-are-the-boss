@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "[sighs] Goodbye, Booth Four. Verdant Silicon is mine.",
+  "seconds": 5.029,
+  "words": [
+    [
+      "[sighs]",
+      0.985,
+      1.145
+    ],
+    [
+      "Goodbye,",
+      1.185,
+      1.505
+    ],
+    [
+      "Booth",
+      1.545,
+      1.785
+    ],
+    [
+      "Four.",
+      1.865,
+      2.745
+    ],
+    [
+      "Verdant",
+      2.905,
+      3.305
+    ],
+    [
+      "Silicon",
+      3.385,
+      3.945
+    ],
+    [
+      "is",
+      4.105,
+      4.265
+    ],
+    [
+      "mine.",
+      4.425,
+      5.029
+    ]
+  ],
+  "trimmed_lead_s": 0.055
+}

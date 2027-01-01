@@ -1,0 +1,23 @@
+{
+  "voice": "roger",
+  "text": "Shareholder value: transcendent.",
+  "seconds": 3.127,
+  "words": [
+    [
+      "Shareholder",
+      0.369,
+      0.742
+    ],
+    [
+      "value:",
+      0.902,
+      1.782
+    ],
+    [
+      "transcendent.",
+      1.942,
+      3.127
+    ]
+  ],
+  "trimmed_lead_s": 0.058
+}

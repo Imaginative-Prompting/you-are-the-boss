@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Expensing an espresso during a layoff? Bold.",
+  "seconds": 3.793,
+  "words": [
+    [
+      "Expensing",
+      0.232,
+      0.872
+    ],
+    [
+      "an",
+      0.952,
+      0.992
+    ],
+    [
+      "espresso",
+      1.032,
+      1.672
+    ],
+    [
+      "during",
+      1.752,
+      1.992
+    ],
+    [
+      "a",
+      2.072,
+      2.152
+    ],
+    [
+      "layoff?",
+      2.232,
+      2.952
+    ],
+    [
+      "Bold.",
+      3.192,
+      3.793
+    ]
+  ],
+  "trimmed_lead_s": 0.008
+}

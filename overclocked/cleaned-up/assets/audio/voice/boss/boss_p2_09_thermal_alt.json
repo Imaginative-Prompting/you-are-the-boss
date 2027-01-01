@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Every triangle superheated! Nowhere to stand!",
+  "seconds": 3.176,
+  "words": [
+    [
+      "Every",
+      0.0,
+      0.291
+    ],
+    [
+      "triangle",
+      0.371,
+      0.851
+    ],
+    [
+      "superheated!",
+      1.011,
+      1.851
+    ],
+    [
+      "Nowhere",
+      2.051,
+      2.291
+    ],
+    [
+      "to",
+      2.371,
+      2.531
+    ],
+    [
+      "stand!",
+      2.771,
+      3.171
+    ]
+  ],
+  "trimmed_lead_s": 0.189
+}

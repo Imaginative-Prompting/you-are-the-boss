@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Prism-traced in real time!",
+  "seconds": 2.148,
+  "words": [
+    [
+      "Prism-traced",
+      0.065,
+      0.785
+    ],
+    [
+      "in",
+      0.865,
+      1.025
+    ],
+    [
+      "real",
+      1.185,
+      1.425
+    ],
+    [
+      "time!",
+      1.505,
+      2.148
+    ]
+  ],
+  "trimmed_lead_s": 0.015
+}

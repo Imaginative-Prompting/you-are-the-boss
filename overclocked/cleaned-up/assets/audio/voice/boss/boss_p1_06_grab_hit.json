@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Actually, I don't do one-on-ones. Terminated.",
+  "seconds": 3.622,
+  "words": [
+    [
+      "Actually,",
+      0.0,
+      0.87
+    ],
+    [
+      "I",
+      0.95,
+      1.03
+    ],
+    [
+      "don't",
+      1.11,
+      1.35
+    ],
+    [
+      "do",
+      1.43,
+      1.51
+    ],
+    [
+      "one-on-ones.",
+      1.59,
+      2.59
+    ],
+    [
+      "Terminated.",
+      2.87,
+      3.622
+    ]
+  ],
+  "trimmed_lead_s": 0.17
+}

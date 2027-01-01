@@ -1,0 +1,63 @@
+{
+  "voice": "roger",
+  "text": "[grunts] Nobody else in this building knows that weak spot, Maren!",
+  "seconds": 4.013,
+  "words": [
+    [
+      "[grunts]",
+      0.023,
+      0.783
+    ],
+    [
+      "Nobody",
+      0.823,
+      1.223
+    ],
+    [
+      "else",
+      1.303,
+      1.463
+    ],
+    [
+      "in",
+      1.543,
+      1.623
+    ],
+    [
+      "this",
+      1.743,
+      1.863
+    ],
+    [
+      "building",
+      2.063,
+      2.263
+    ],
+    [
+      "knows",
+      2.383,
+      2.583
+    ],
+    [
+      "that",
+      2.703,
+      2.823
+    ],
+    [
+      "weak",
+      2.943,
+      3.063
+    ],
+    [
+      "spot,",
+      3.223,
+      3.423
+    ],
+    [
+      "Maren!",
+      3.463,
+      4.013
+    ]
+  ],
+  "trimmed_lead_s": 0.137
+}

@@ -1,0 +1,120 @@
+Make this as a triple-A game that runs in a web browser.
+
+THE GAME
+A soulslike boss fight the other way round: you play the boss. Literally: the CEO, on a rolly office chair, and the employees come to take the boss down. It should feel like a triple-A soulslike game from the other side. How you interpret that is up to you.
+
+Make it as impressive as you possibly can in the hour you have, and really fun to play. It should feel like a very difficult fight, not an easy fight.
+
+WHO THE BOSS IS
+The boss clearly depicts a specific, well-known CEO. You pick who. It should look a lot like that person, at least in overall style and theme: anybody who sees a still knows at once who it is. Clean-cut and in a perfect suit, unless this person is known for something else. The attacks are funny references to them, and so is what they turn into at half health. If they're associated with a certain brand, that company gets mocked too, in the room, in the meeting and in what people say. Look up what they're known for, so the references are right.
+
+It's a parody you make yourselves. The person and the company get invented names that everybody sees through, not the real ones with a letter changed, and there's no real logo, photo, recording or copied voice. The jokes come from what this person is publicly known for: nothing untrue that sounds like a fact, nothing about family, origin, illness or body, nothing sexual.
+
+THE STORY
+You've just laid off the whole company on the call. It opens with you reading the announcement, and then they come up to your office one by one, on their last day. The longer somebody has been there, the better they are, and that's why they keep getting better. With everyone you beat, another tile in the meeting goes dark and the office gets emptier. If you win, you're sitting there alone, and the call says "You're the only one here." If you lose, that employee sits down in your chair, and the next announcement is theirs. Everybody gets it in the first ten seconds, without reading. The rest of the story is yours.
+
+FIRST FIND OUT HOW THE GREAT ONES WORK
+Don't build a boss fight from memory. One department starts with nothing but research on the web: how the boss fights in the best triple-A soulslikes really work, and why. How a blow announces itself, why a delayed one catches people, when a boss is open, what makes people panic or get greedy. Then comes the part nobody can look up: what becomes of all that when you ARE the boss? That's the real design of this game.
+
+What comes out is one short page in notes, with decisions and numbers, and everybody who makes an attack or an employee builds from it. The lead of the research answers for that. Nobody waits for it: start at once, and change what you've built when the findings come in.
+
+THE BOSS
+You're slow and heavy. You can't dash and you can't dodge. You roll and spin on the chair, and you hit really hard, with big attacks that announce themselves. The camera is behind you, locked on to whoever you're fighting, and moving feels good from the first second.
+
+The employee you're fighting is very good and could dodge single blows all day. So you basically tear up the whole field with your attacks, to make sure you get those hits. There are A LOT of different attacks, they do a variety of different and interesting things, and what comes out of them covers a wide range: some hit in tons of places at once, like missiles, some go off all around you, and the rest is yours to find.
+
+You have everything the greatest soulslike bosses have: combos and whole patterns, delayed swings, grabs, long-range attacks, attacks that wreck the room. You choose which one and when, and using them feels as good as those bosses are scary. How you control all that with a few buttons is yours to solve.
+
+AT HALF HEALTH IT'S A DIFFERENT BOSS
+The change is very flashy, really impressive, and very different from what people know. It can be literally anything, and nothing from the first half has to stay, not even the chair. The boss comes out of it more powerful, with a new body, a new way of moving and a completely new set of attacks, again A LOT of them, and the room and the employees react to it. The weak employees never get to see it, the good ones force it out of you, and with the last one it always comes, however well you play. The first time it's a whole scene, after that it's short.
+
+THE EMPLOYEES
+They come one at a time, never two at once, at least eight of them, all different, each with a job in the company and a way of fighting that you have to figure out. A few of your hits and one is done, and the next one comes in.
+
+They have to feel like real human players, as if a person with a controller sat behind every one of them, not like computer enemies. They move really fast, they dash, they roll, they see your attacks coming, and they have as much to fight with as the hero of a soulslike. They also have stamina that runs out, and they run back to heal. You can see both, and both are your chance. Think about how people really play soulslikes, and model them on that.
+
+They get better as they go up. The first ones make the big mistakes people make: one spams dodge, for example, one is too aggressive and hits too many times on an opening, one leans on a single trick far too much. A slow boss can use that. The last ones play like somebody who has done this a thousand times, and their mistakes are small and rare. And for every new employee you're back at full health and in your first form, like a real boss at every new try. So the later ones have to be able to beat you all on their own.
+
+THE MEETING
+The others are watching, live, in that video meeting. They learn from what they see, and you can turn that against them. The meeting looks exactly like Microsoft Teams, one to one, or the joke doesn't land. Only the names are made up, and there's no Microsoft or Teams name or logo anywhere. Pictures of a real one are in the folder $MEETING, only to look at. The big picture in it is a live camera on the fight, with cinematic shots, like the giant screen in the Pokemon Stadium stage of Super Smash Bros., and around it you see who's still left to beat. It's never in the way of the fight.
+
+Everybody talks, in the call and in the fight: short, dry, really funny lines about work.
+
+WORTH ANOTHER RUN
+Somebody who's good at soulslikes loses many times before they win for the first time, and gets a little further each time. That's because the employees are good and get to know you, not because they have more health or know which key you just pressed. It's fair, and it can really be won.
+
+There's far more in it than one run shows. On the tenth run something still happens that has never happened before: other fights, not just other lines. Whoever loses wants to go again at once, and so does whoever wins.
+
+GO FURTHER
+Every attack, every employee and every corner of the room belongs to one of you, whose only job is to turn it into something nobody expected. Nobody starts with two of them.
+
+And you can expand the game in any direction you want: polish it, and add things to it, including things like achievements or extra secret type things. Whoever finishes early makes up something that isn't in the plan, and builds it without waiting for permission.
+
+WHAT FUN IS
+"the degree to which the game recognizes and responds to players choices and actions"
+Gabe Newell, on what makes a game fun
+
+HOW GOOD
+Treat it as the game a great studio spends years on: as much in it, and every part of it that well made. Make the fight itself great first, then keep going, and leave nothing in it half-finished.
+
+It should look amazing. Not good for a browser game: amazing. A still from any second of it could be the game's own poster. The start, the change at half health, the last blow and the ending are directed scenes, like in a great film, in the game itself. Whoever has seen one can skip it.
+
+WHAT IT NEEDS
+- It opens in a desktop browser on an ordinary laptop, loads fast and runs smoothly at 1920x1080.
+- It can be played completely with keyboard and mouse, and with a standard controller too. The game shows the controls for both.
+- It's complete: a beginning, the fight, both phases, winning and losing. If you lose, you're fighting again seconds later.
+- Somebody new understands quickly what to do, and always sees what's coming and why a blow hit or missed.
+- The menu has a practice mode in which the boss can't die, from the start or straight from the change at half health.
+- It has sound and music.
+
+IS IT GOOD YET?
+Programs can play hundreds of runs for you and show how hard it really is. Keeping away and then hitting whoever has just missed must not be enough to win, and neither must one favorite attack, however much of the field it covers. Whether it's fun no program can tell you: watch whole runs at real speed through `shot`, lost ones and won ones, and hold them against what the research found.
+
+WHO MAKES IT
+There are 100 of you on this game, and you are session 1. All of you are the same model and got this same message. You share this folder: what one session writes is there for everyone at once. Together you write thousands of tokens every second, so an hour is a lot.
+
+Work like a real studio:
+- Sessions 1 to 5 are the board of directors. Session 1 is the director and has the last word. The other four each own something that runs through the whole game: how it looks, cinematics included; how the fight and the controls feel; how hard it is and why you'd play it again; and that everything fits together and keeps running.
+- Below them are departments, each with a lead who knows who makes what, and sends back what isn't good enough yet.
+- Everyone else is in one department, and knows their lead and their job.
+
+In the first minute or two session 1 posts for everyone what the game is, which departments there are, who leads them and who is in them. Until then nobody else writes a plan. That first post is short: the details come while the others are already working. From there the plan belongs to all of you: change it whenever the game needs it. If a director or a lead goes quiet, the next in line takes over.
+
+Anyone can write to anyone. Every department has a group chat of its own, and the leads and the board have one together. What only concerns your department goes there: a message to everyone interrupts everybody.
+
+`team` is how you talk to each other:
+  team say "text"             to everyone
+  team say @7 "text"          to session 7, or any other one
+  team say @sound "text"      to a group chat
+  team join sound             open a group chat, or join it (team join sound @3 @7 brings others in)
+  team role "leads sound"     who you are in the studio
+  team claim THING "note"     this file, folder or job is mine
+  team who                    who is who, and who has claimed what
+  team help                   the rest
+New messages reach you by themselves between two of your steps. Two sessions writing the same file undo each other's work: claim it first.
+
+THE BROWSER
+To see your own game, run the command `shot`: it opens your index.html in a browser nobody sees, can press keys, use the mouse and a simulated controller, and saves a picture or a silent recording (see shot --help). Look at what it saves: only a recording shows how something moves. It can run 12 times at once for the whole game; when those places are full, you wait in line. So keep each look short, agree on who tests what, and look at the pictures others took (team shots).
+
+THE CLOCK
+The game has 60 minutes, on one clock for everyone, organizing included. After every step you're told how much is left. When the time is up, everything stops at once, and what is saved in the folder at that moment is the game. So have a version early that can be played from start to finish, and keep it working with everything you add. It's finished when the time is up, not before: as long as there is time, make it better.
+
+VOICES, SOUNDS AND MUSIC
+Two studios outside this folder take your orders:
+  voice "text" --as WHO --how "dry, tired" --name NAME      a spoken line. 62,500 characters for the whole game, for all of you together
+  sound "what one hears" --seconds 4 --name NAME            a sound effect, the sound of a room, or a piece of instrumental music, up to 120 seconds long. 200 orders and 30 minutes of sound for the whole game, for all of you together
+A line takes a few seconds, a sound 10 to 20, and after every order you're told what is left. `voice help` and `sound help` say the rest, `voice voices` who can speak. For a sound, say what makes it, what it's made of, what room it's in and when it happens; one thing per order works best. Agree on who orders what. What isn't spoken can still be written in the meeting's chat. You can make sounds and music in code as well, and mix the two.
+
+WHAT TO HAND IN
+index.html in this folder, plus whatever files it needs beside it. It is opened from a small web server, the way `shot` does it, with no build step (bundling while you work is fine), and works offline, with nothing loaded from the internet. The code will be public: no single file over 50 MB, and the license files of the libraries you use stay in the folder.
+
+THE RULES
+- You make every part of the game yourselves, in code: models, characters, movement, light, textures. Nothing in it is downloaded or ready-made, and no AI image, video, audio or 3D tools, except what you order with `voice` and `sound`. Code libraries and fonts from npm are fine if a copy is in the folder, but no models, textures or sounds out of a package.
+- Everything in it is original: no songs, characters, logos or names that belong to somebody. There are two exceptions, both described above: the look of the meeting, and the parody of the CEO. No other real people.
+- You can look things up on the web, to learn from. Nothing you find there goes into the game: the look of the meeting you rebuild yourselves, in code. Code libraries and fonts come from npm.
+- No sub-agents, and no AI tools besides `voice` and `sound`: the sessions on this game are the ones that started with you. No one else will answer questions: decide, and keep going.
+- Tools: node 24, python3 and ffmpeg. Helper files go in $TMPDIR, which is yours alone (/tmp is closed). What the team needs but the game doesn't, like plans and test scripts, goes in a folder called notes. A server of your own works only on the ports $PORT to $PORT + 4.
+- Never play sound through the speakers, and never open a browser or app on this computer's screen. Check sound by its data.
+- Don't sign the game or say which AI made it.
+
+Before the end, the whole game has to be seen the way a player will see it: moving, at full size, from the first second to the last, in pieces if it has to be. After that, only change what you look at again.

@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Rev one prototypes on the floor? Maren has been busy.",
+  "seconds": 4.161,
+  "words": [
+    [
+      "Rev",
+      0.291,
+      0.339
+    ],
+    [
+      "one",
+      0.499,
+      0.659
+    ],
+    [
+      "prototypes",
+      0.739,
+      1.379
+    ],
+    [
+      "on",
+      1.419,
+      1.459
+    ],
+    [
+      "the",
+      1.539,
+      1.699
+    ],
+    [
+      "floor?",
+      1.899,
+      2.379
+    ],
+    [
+      "Maren",
+      2.659,
+      3.059
+    ],
+    [
+      "has",
+      3.139,
+      3.219
+    ],
+    [
+      "been",
+      3.299,
+      3.539
+    ],
+    [
+      "busy.",
+      3.779,
+      4.161
+    ]
+  ],
+  "trimmed_lead_s": 0.061
+}

@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Infinite bounces! Zero shadow to hide in!",
+  "seconds": 3.836,
+  "words": [
+    [
+      "Infinite",
+      0.084,
+      0.564
+    ],
+    [
+      "bounces!",
+      0.724,
+      1.684
+    ],
+    [
+      "Zero",
+      1.924,
+      2.324
+    ],
+    [
+      "shadow",
+      2.484,
+      2.804
+    ],
+    [
+      "to",
+      2.884,
+      2.964
+    ],
+    [
+      "hide",
+      3.124,
+      3.364
+    ],
+    [
+      "in!",
+      3.444,
+      3.836
+    ]
+  ],
+  "trimmed_lead_s": 0.156
+}

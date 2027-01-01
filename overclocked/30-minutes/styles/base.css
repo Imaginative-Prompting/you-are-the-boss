@@ -1,0 +1,318 @@
+/* OVERCLOCKED: THE LAST ALL-HANDS — Base Shell & Layer Architecture */
+
+:root {
+  /* Typography */
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-brand: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-soul: 'Cinzel', Georgia, serif;
+
+  /* Verdant Silicon Brand Palette */
+  --vs-obsidian: #07090b;
+  --vs-charcoal: #101418;
+  --vs-titanium: #c7d1d9;
+  --vs-emerald: #76b900;
+  --vs-emerald-bright: #00f080;
+  --vs-emerald-glow: rgba(0, 240, 128, 0.35);
+  --vs-gold: #e4b84d;
+  --vs-crimson: #e03c3c;
+  --vs-amber: #f59e0b;
+
+  /* WorkLink 1:1 Dark Mode Palette */
+  --wl-bg-canvas: #141414;
+  --wl-bg-chrome: #1f1f1f;
+  --wl-bg-surface: #292929;
+  --wl-bg-hover: #333333;
+  --wl-border: #3d3d3d;
+  --wl-text-primary: #ffffff;
+  --wl-text-secondary: #c7c7c7;
+  --wl-text-muted: #9a9a9a;
+  --wl-accent: #5b5fc7;
+  --wl-accent-hover: #7579eb;
+  --wl-danger: #c4314b;
+  --wl-online: #13a10e;
+
+  /* WorkLink Dynamic Safe-Zone Insets (updated live by src/ui/meeting-shell.js) */
+  --wl-top-inset: 0px;
+  --wl-right-inset: 0px;
+  --wl-bottom-inset: 0px;
+  --wl-left-inset: 0px;
+
+  /* Canonical Z-Index Stack (aligned with notes/ui-meeting-spec.md) */
+  --z-viewport: 0;
+  --z-hud: 10;
+  --z-meeting: 20;
+  --z-cinematic: 30;
+  --z-overlay: 40;
+  --z-menu: 50;
+  --z-boot: 100;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  color-scheme: dark;
+  background-color: var(--vs-obsidian);
+  color: #f3f6f9;
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--vs-emerald-bright);
+  outline-offset: 2px;
+}
+
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #121b18 0%, #07090b 70%);
+}
+
+/* Primary 3D WebGL2 Viewport */
+#viewport-layer {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-viewport);
+}
+
+#game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  touch-action: none;
+}
+
+/* Non-blocking UI Mount Roots — child interactive controls set pointer-events: auto */
+#boss-hud-root,
+#worklink-root,
+#cinematic-letterbox,
+#overlays-root,
+#menus-root {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#boss-hud-root { z-index: var(--z-hud); }
+#worklink-root { z-index: var(--z-meeting); }
+#cinematic-letterbox { z-index: var(--z-cinematic); }
+#overlays-root { z-index: var(--z-overlay); }
+#menus-root { z-index: var(--z-menu); }
+
+/* Boot Splash Screen */
+#boot-splash {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-boot);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: radial-gradient(ellipse at 50% 45%, #0e1a14 0%, #06080a 75%);
+  transition: opacity 420ms ease, visibility 420ms ease;
+}
+
+#boot-splash.is-hidden {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+.boot-emblem {
+  width: 72px;
+  height: 72px;
+  filter: drop-shadow(0 0 22px rgba(118, 185, 0, 0.5));
+  animation: bootPulse 2.2s ease-in-out infinite;
+}
+
+.boot-brand {
+  font-family: var(--font-brand);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--vs-emerald-bright);
+}
+
+.boot-title {
+  font-family: var(--font-soul);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #f4f7f5;
+  text-shadow: 0 2px 24px rgba(0, 240, 128, 0.25);
+}
+
+.boot-bar {
+  width: 280px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.boot-bar-fill {
+  width: 38%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--vs-emerald), var(--vs-emerald-bright));
+  border-radius: 999px;
+  animation: bootSweep 1.2s ease-in-out infinite;
+}
+
+.boot-status {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #8fa399;
+  letter-spacing: 0.06em;
+}
+
+@keyframes bootPulse {
+  0%, 100% { transform: scale(1); opacity: 0.92; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+
+@keyframes bootSweep {
+  0% { transform: translateX(-110%); }
+  100% { transform: translateX(300%); }
+}
+
+/* Shared AAA Keycap & Gamepad Prompt Tokens (usable by @24, @79, @80, @82) */
+.vs-tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.vs-keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: linear-gradient(180deg, #252b33 0%, #15191f 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: #eef5f1;
+  line-height: 1;
+}
+
+.vs-pad-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #2d333c 0%, #171b21 100%);
+  border: 1px solid rgba(0, 240, 128, 0.42);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+  font-family: var(--font-brand);
+  font-size: 11px;
+  font-weight: 700;
+  color: #00f080;
+  line-height: 1;
+}
+
+/* Sleek Dark Scrollbars (WorkLink chat & menus) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 240, 128, 0.42);
+}
+
+/* WebGL2 Context-Loss Recovery Banner */
+.vs-runtime-guard-banner {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(6, 8, 10, 0.84);
+  backdrop-filter: blur(8px);
+}
+
+.vs-runtime-guard-banner.is-visible {
+  display: flex;
+}
+
+.vs-runtime-guard-card {
+  max-width: 460px;
+  padding: 24px 28px;
+  border-radius: 12px;
+  background: #101418;
+  border: 1px solid rgba(0, 240, 128, 0.42);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vs-runtime-guard-title {
+  font-family: var(--font-brand);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--vs-emerald-bright);
+}
+
+.vs-runtime-guard-detail {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c5d1cb;
+}
+
+.vs-runtime-guard-btn {
+  margin-top: 4px;
+  align-self: center;
+  padding: 9px 18px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 240, 128, 0.65);
+  background: rgba(118, 185, 0, 0.25);
+  color: #ffffff;
+  font-family: var(--font-brand);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+}
+
+.vs-runtime-guard-btn:hover {
+  background: rgba(118, 185, 0, 0.42);
+}
+

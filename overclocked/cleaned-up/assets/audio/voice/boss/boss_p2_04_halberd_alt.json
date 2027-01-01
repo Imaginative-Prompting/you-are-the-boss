@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Yield rate: zero! Cleave the silicon!",
+  "seconds": 2.899,
+  "words": [
+    [
+      "Yield",
+      0.111,
+      0.351
+    ],
+    [
+      "rate:",
+      0.511,
+      0.831
+    ],
+    [
+      "zero!",
+      0.991,
+      1.551
+    ],
+    [
+      "Cleave",
+      1.711,
+      2.031
+    ],
+    [
+      "the",
+      2.071,
+      2.111
+    ],
+    [
+      "silicon!",
+      2.271,
+      2.899
+    ]
+  ],
+  "trimmed_lead_s": 0.049
+}

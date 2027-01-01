@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "[grunts] Watch the leather!",
+  "seconds": 1.797,
+  "words": [
+    [
+      "[grunts]",
+      0.546,
+      0.61
+    ],
+    [
+      "Watch",
+      0.626,
+      0.866
+    ],
+    [
+      "the",
+      0.946,
+      1.026
+    ],
+    [
+      "leather!",
+      1.186,
+      1.797
+    ]
+  ],
+  "trimmed_lead_s": 0.094
+}

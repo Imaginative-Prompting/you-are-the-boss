@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Direct to chip. High voltage.",
+  "seconds": 2.182,
+  "words": [
+    [
+      "Direct",
+      0.06,
+      0.3
+    ],
+    [
+      "to",
+      0.38,
+      0.46
+    ],
+    [
+      "chip.",
+      0.54,
+      1.06
+    ],
+    [
+      "High",
+      1.26,
+      1.42
+    ],
+    [
+      "voltage.",
+      1.5,
+      2.182
+    ]
+  ],
+  "trimmed_lead_s": 0.02
+}

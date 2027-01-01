@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "No thermal throttling! Let the marble glow!",
+  "seconds": 3.595,
+  "words": [
+    [
+      "No",
+      0.155,
+      0.395
+    ],
+    [
+      "thermal",
+      0.475,
+      0.795
+    ],
+    [
+      "throttling!",
+      0.875,
+      1.675
+    ],
+    [
+      "Let",
+      1.915,
+      2.075
+    ],
+    [
+      "the",
+      2.155,
+      2.235
+    ],
+    [
+      "marble",
+      2.395,
+      2.795
+    ],
+    [
+      "glow!",
+      2.875,
+      3.595
+    ]
+  ],
+  "trimmed_lead_s": 0.005
+}

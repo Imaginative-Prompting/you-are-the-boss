@@ -1,0 +1,78 @@
+{
+  "voice": "roger",
+  "text": "Sora. Still modeling my timings on the call? Let us see your loss curve.",
+  "seconds": 5.139,
+  "words": [
+    [
+      "Sora.",
+      0.194,
+      0.69
+    ],
+    [
+      "Still",
+      1.17,
+      1.41
+    ],
+    [
+      "modeling",
+      1.49,
+      1.81
+    ],
+    [
+      "my",
+      1.89,
+      2.05
+    ],
+    [
+      "timings",
+      2.17,
+      2.45
+    ],
+    [
+      "on",
+      2.53,
+      2.61
+    ],
+    [
+      "the",
+      2.65,
+      2.69
+    ],
+    [
+      "call?",
+      2.77,
+      3.37
+    ],
+    [
+      "Let",
+      3.65,
+      3.73
+    ],
+    [
+      "us",
+      3.81,
+      3.89
+    ],
+    [
+      "see",
+      3.97,
+      4.05
+    ],
+    [
+      "your",
+      4.13,
+      4.21
+    ],
+    [
+      "loss",
+      4.29,
+      4.53
+    ],
+    [
+      "curve.",
+      4.61,
+      5.139
+    ]
+  ],
+  "trimmed_lead_s": 0.03
+}

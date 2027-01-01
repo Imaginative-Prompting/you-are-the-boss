@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "You broke the executive chair. Fine. Thermal limiters off.",
+  "seconds": 3.894,
+  "words": [
+    [
+      "You",
+      0.054,
+      0.214
+    ],
+    [
+      "broke",
+      0.294,
+      0.454
+    ],
+    [
+      "the",
+      0.494,
+      0.534
+    ],
+    [
+      "executive",
+      0.614,
+      1.094
+    ],
+    [
+      "chair.",
+      1.254,
+      1.694
+    ],
+    [
+      "Fine.",
+      1.894,
+      2.414
+    ],
+    [
+      "Thermal",
+      2.614,
+      2.854
+    ],
+    [
+      "limiters",
+      2.934,
+      3.334
+    ],
+    [
+      "off.",
+      3.494,
+      3.894
+    ]
+  ],
+  "trimmed_lead_s": 0.026
+}

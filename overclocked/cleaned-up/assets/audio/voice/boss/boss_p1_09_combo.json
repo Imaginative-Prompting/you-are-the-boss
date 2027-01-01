@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Sixty direct reports! Zero excuses!",
+  "seconds": 3.178,
+  "words": [
+    [
+      "Sixty",
+      0.23,
+      0.55
+    ],
+    [
+      "direct",
+      0.63,
+      0.95
+    ],
+    [
+      "reports!",
+      1.23,
+      1.71
+    ],
+    [
+      "Zero",
+      1.91,
+      2.23
+    ],
+    [
+      "excuses!",
+      2.31,
+      3.178
+    ]
+  ],
+  "trimmed_lead_s": 0.01
+}

@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "One hundred thirty five kilowatts of pure airflow!",
+  "seconds": 3.767,
+  "words": [
+    [
+      "One",
+      0.266,
+      0.346
+    ],
+    [
+      "hundred",
+      0.426,
+      0.746
+    ],
+    [
+      "thirty",
+      0.906,
+      1.066
+    ],
+    [
+      "five",
+      1.226,
+      1.386
+    ],
+    [
+      "kilowatts",
+      1.546,
+      2.026
+    ],
+    [
+      "of",
+      2.106,
+      2.346
+    ],
+    [
+      "pure",
+      2.426,
+      2.746
+    ],
+    [
+      "airflow!",
+      2.986,
+      3.767
+    ]
+  ],
+  "trimmed_lead_s": 0.054
+}

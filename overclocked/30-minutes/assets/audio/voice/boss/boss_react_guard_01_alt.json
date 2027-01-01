@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Hiding behind a slide deck? Cute.",
+  "seconds": 2.873,
+  "words": [
+    [
+      "Hiding",
+      0.098,
+      0.418
+    ],
+    [
+      "behind",
+      0.498,
+      0.738
+    ],
+    [
+      "a",
+      0.818,
+      0.938
+    ],
+    [
+      "slide",
+      1.058,
+      1.378
+    ],
+    [
+      "deck?",
+      1.458,
+      2.018
+    ],
+    [
+      "Cute.",
+      2.258,
+      2.873
+    ]
+  ],
+  "trimmed_lead_s": 0.062
+}

@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Enough demos. Straight to production.",
+  "seconds": 2.46,
+  "words": [
+    [
+      "Enough",
+      0.003,
+      0.323
+    ],
+    [
+      "demos.",
+      0.363,
+      1.083
+    ],
+    [
+      "Straight",
+      1.283,
+      1.603
+    ],
+    [
+      "to",
+      1.643,
+      1.683
+    ],
+    [
+      "production.",
+      1.763,
+      2.46
+    ]
+  ],
+  "trimmed_lead_s": 0.077
+}

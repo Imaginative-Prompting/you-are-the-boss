@@ -1,0 +1,126 @@
+@font-face {
+  font-family: 'Cinzel';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/cinzel-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/cinzel-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/cinzel-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/cinzel-700.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/barlow-semi-condensed-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/barlow-semi-condensed-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/barlow-semi-condensed-600.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url('fonts/barlow-semi-condensed-700.woff2') format('woff2');
+}
+
+/* The entire interface shares the same 1080p reference plane as the camera. */
+#ui {
+  --gold: #dba85c;
+  --ivory: #fff0cf;
+  --ink: #111626;
+  --display: Cinzel, 'Times New Roman', serif;
+  --body: 'Barlow Semi Condensed', 'Arial Narrow', system-ui, sans-serif;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 50;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  overflow: clip;
+  font: 500 20px/1.15 var(--body);
+  color: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+}
+.fn-stage {
+  position: absolute;
+  width: 1920px;
+  height: 1080px;
+  top: 50%;
+  left: 50%;
+  margin-left: -960px;
+  margin-top: -540px;
+  transform-origin: 50% 50%;
+  pointer-events: none;
+  isolation: isolate;
+}
+.fn-stage *,
+.fn-stage *::before,
+.fn-stage *::after { box-sizing: border-box; }
+:where(.fn-stage) button {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  appearance: none;
+  color: inherit;
+  font: inherit;
+  pointer-events: auto;
+  cursor: pointer;
+}
+:where(.fn-stage) button:focus-visible { outline: 1px solid var(--ivory); outline-offset: 3px; }
+.fn-pause {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 18px;
+  text-shadow: 0 1px 4px #02040a, 0 2px 9px #02040a;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  color: #fff8e6;
+  opacity: .82;
+  transition: opacity .15s;
+}
+.fn-pause svg { filter: drop-shadow(0 1px 3px #02040a); }
+.fn-pause:hover { opacity: 1; }
+.fn-pause[hidden] { display: none; }
+
+#game.fn-cursor-away { cursor:none; }

@@ -1,0 +1,63 @@
+{
+  "voice": "roger",
+  "text": "Elena. Great work on the PrismTrace kernel. I am keeping it.",
+  "seconds": 4.324,
+  "words": [
+    [
+      "Elena.",
+      0.108,
+      0.757
+    ],
+    [
+      "Great",
+      0.997,
+      1.317
+    ],
+    [
+      "work",
+      1.477,
+      1.717
+    ],
+    [
+      "on",
+      1.757,
+      1.797
+    ],
+    [
+      "the",
+      1.877,
+      1.957
+    ],
+    [
+      "PrismTrace",
+      1.997,
+      2.597
+    ],
+    [
+      "kernel.",
+      2.917,
+      3.357
+    ],
+    [
+      "I",
+      3.477,
+      3.53
+    ],
+    [
+      "am",
+      3.584,
+      3.637
+    ],
+    [
+      "keeping",
+      3.717,
+      3.957
+    ],
+    [
+      "it.",
+      4.037,
+      4.324
+    ]
+  ],
+  "trimmed_lead_s": 0.043
+}

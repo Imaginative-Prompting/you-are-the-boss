@@ -1,0 +1,68 @@
+{
+  "voice": "roger",
+  "text": "Shipped with zero open defects. Because nobody is left to file them.",
+  "seconds": 4.964,
+  "words": [
+    [
+      "Shipped",
+      0.153,
+      0.473
+    ],
+    [
+      "with",
+      0.553,
+      0.713
+    ],
+    [
+      "zero",
+      0.953,
+      1.273
+    ],
+    [
+      "open",
+      1.433,
+      1.673
+    ],
+    [
+      "defects.",
+      1.753,
+      2.593
+    ],
+    [
+      "Because",
+      2.793,
+      3.113
+    ],
+    [
+      "nobody",
+      3.273,
+      3.673
+    ],
+    [
+      "is",
+      3.753,
+      3.833
+    ],
+    [
+      "left",
+      3.913,
+      4.073
+    ],
+    [
+      "to",
+      4.153,
+      4.233
+    ],
+    [
+      "file",
+      4.313,
+      4.553
+    ],
+    [
+      "them.",
+      4.633,
+      4.964
+    ]
+  ],
+  "trimmed_lead_s": 0.087
+}

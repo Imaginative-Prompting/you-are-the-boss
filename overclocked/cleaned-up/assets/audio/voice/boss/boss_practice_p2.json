@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Skipping straight to Phase Two. Straight to the good slides.",
+  "seconds": 4.302,
+  "words": [
+    [
+      "Skipping",
+      0.543,
+      0.623
+    ],
+    [
+      "straight",
+      0.783,
+      1.103
+    ],
+    [
+      "to",
+      1.183,
+      1.263
+    ],
+    [
+      "Phase",
+      1.343,
+      1.663
+    ],
+    [
+      "Two.",
+      1.743,
+      2.343
+    ],
+    [
+      "Straight",
+      2.543,
+      2.863
+    ],
+    [
+      "to",
+      2.943,
+      3.023
+    ],
+    [
+      "the",
+      3.063,
+      3.103
+    ],
+    [
+      "good",
+      3.343,
+      3.503
+    ],
+    [
+      "slides.",
+      3.583,
+      4.302
+    ]
+  ],
+  "trimmed_lead_s": 0.017
+}

@@ -1,0 +1,18 @@
+{
+  "voice": "roger",
+  "text": "Maximum throughput!",
+  "seconds": 1.614,
+  "words": [
+    [
+      "Maximum",
+      0.28,
+      0.76
+    ],
+    [
+      "throughput!",
+      0.84,
+      1.614
+    ]
+  ],
+  "trimmed_lead_s": 0.04
+}

@@ -1,0 +1,63 @@
+{
+  "voice": "roger",
+  "text": "You still fight like a hardware verification lead, Maren! Too clean!",
+  "seconds": 4.645,
+  "words": [
+    [
+      "You",
+      0.069,
+      0.229
+    ],
+    [
+      "still",
+      0.389,
+      0.549
+    ],
+    [
+      "fight",
+      0.709,
+      0.869
+    ],
+    [
+      "like",
+      0.949,
+      1.029
+    ],
+    [
+      "a",
+      1.109,
+      1.189
+    ],
+    [
+      "hardware",
+      1.269,
+      1.669
+    ],
+    [
+      "verification",
+      1.749,
+      2.469
+    ],
+    [
+      "lead,",
+      2.549,
+      2.749
+    ],
+    [
+      "Maren!",
+      2.789,
+      3.429
+    ],
+    [
+      "Too",
+      3.669,
+      3.829
+    ],
+    [
+      "clean!",
+      3.989,
+      4.645
+    ]
+  ],
+  "trimmed_lead_s": 0.091
+}

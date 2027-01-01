@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Facilities outsourced. Leave the floor buffer.",
+  "seconds": 2.917,
+  "words": [
+    [
+      "Facilities",
+      0.028,
+      0.588
+    ],
+    [
+      "outsourced.",
+      0.668,
+      1.588
+    ],
+    [
+      "Leave",
+      1.868,
+      2.028
+    ],
+    [
+      "the",
+      2.068,
+      2.108
+    ],
+    [
+      "floor",
+      2.188,
+      2.348
+    ],
+    [
+      "buffer.",
+      2.428,
+      2.917
+    ]
+  ],
+  "trimmed_lead_s": 0.052
+}

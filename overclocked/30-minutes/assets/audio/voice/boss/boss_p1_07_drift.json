@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Physical A I, coming through!",
+  "seconds": 2.052,
+  "words": [
+    [
+      "Physical",
+      0.08,
+      0.48
+    ],
+    [
+      "A",
+      0.56,
+      0.64
+    ],
+    [
+      "I,",
+      0.8,
+      1.12
+    ],
+    [
+      "coming",
+      1.2,
+      1.52
+    ],
+    [
+      "through!",
+      1.6,
+      2.052
+    ]
+  ],
+  "trimmed_lead_s": 0.0
+}

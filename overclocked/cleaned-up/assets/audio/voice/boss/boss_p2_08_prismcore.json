@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Twenty thousand Prism Cores in parallel! Try dodging them all!",
+  "seconds": 4.662,
+  "words": [
+    [
+      "Twenty",
+      0.048,
+      0.448
+    ],
+    [
+      "thousand",
+      0.608,
+      1.088
+    ],
+    [
+      "Prism",
+      1.168,
+      1.488
+    ],
+    [
+      "Cores",
+      1.568,
+      1.888
+    ],
+    [
+      "in",
+      2.008,
+      2.128
+    ],
+    [
+      "parallel!",
+      2.448,
+      2.968
+    ],
+    [
+      "Try",
+      3.168,
+      3.488
+    ],
+    [
+      "dodging",
+      3.528,
+      3.888
+    ],
+    [
+      "them",
+      3.968,
+      4.208
+    ],
+    [
+      "all!",
+      4.288,
+      4.662
+    ]
+  ],
+  "trimmed_lead_s": 0.032
+}

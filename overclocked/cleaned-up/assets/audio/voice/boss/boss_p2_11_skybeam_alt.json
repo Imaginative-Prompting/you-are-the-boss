@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Look at that green candlestick! Ten trillion!",
+  "seconds": 4.057,
+  "words": [
+    [
+      "Look",
+      0.359,
+      0.377
+    ],
+    [
+      "at",
+      0.457,
+      0.537
+    ],
+    [
+      "that",
+      0.617,
+      0.777
+    ],
+    [
+      "green",
+      0.857,
+      1.257
+    ],
+    [
+      "candlestick!",
+      1.417,
+      2.457
+    ],
+    [
+      "Ten",
+      2.697,
+      3.017
+    ],
+    [
+      "trillion!",
+      3.177,
+      4.057
+    ]
+  ],
+  "trimmed_lead_s": 0.023
+}

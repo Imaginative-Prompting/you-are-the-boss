@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Your badge is deactivated. Thank you for your service.",
+  "seconds": 3.472,
+  "words": [
+    [
+      "Your",
+      0.066,
+      0.226
+    ],
+    [
+      "badge",
+      0.386,
+      0.546
+    ],
+    [
+      "is",
+      0.626,
+      0.786
+    ],
+    [
+      "deactivated.",
+      0.866,
+      2.066
+    ],
+    [
+      "Thank",
+      2.146,
+      2.306
+    ],
+    [
+      "you",
+      2.386,
+      2.466
+    ],
+    [
+      "for",
+      2.546,
+      2.626
+    ],
+    [
+      "your",
+      2.706,
+      2.866
+    ],
+    [
+      "service.",
+      3.106,
+      3.472
+    ]
+  ],
+  "trimmed_lead_s": 0.094
+}

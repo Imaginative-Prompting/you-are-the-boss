@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Watching the call? Try predicting that.",
+  "seconds": 3.032,
+  "words": [
+    [
+      "Watching",
+      0.123,
+      0.443
+    ],
+    [
+      "the",
+      0.483,
+      0.523
+    ],
+    [
+      "call?",
+      0.603,
+      1.243
+    ],
+    [
+      "Try",
+      1.483,
+      1.723
+    ],
+    [
+      "predicting",
+      1.803,
+      2.363
+    ],
+    [
+      "that.",
+      2.443,
+      3.032
+    ]
+  ],
+  "trimmed_lead_s": 0.117
+}

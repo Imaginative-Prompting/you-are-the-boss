@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Restructuring the floor plan!",
+  "seconds": 2.252,
+  "words": [
+    [
+      "Restructuring",
+      0.464,
+      1.04
+    ],
+    [
+      "the",
+      1.08,
+      1.12
+    ],
+    [
+      "floor",
+      1.28,
+      1.52
+    ],
+    [
+      "plan!",
+      1.6,
+      2.252
+    ]
+  ],
+  "trimmed_lead_s": 0.08
+}

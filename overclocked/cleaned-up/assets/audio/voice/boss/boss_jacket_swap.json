@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Black is the absence of choice. Fresh jacket, same valuation.",
+  "seconds": 5.021,
+  "words": [
+    [
+      "Black",
+      0.481,
+      0.577
+    ],
+    [
+      "is",
+      0.737,
+      0.897
+    ],
+    [
+      "the",
+      1.017,
+      1.137
+    ],
+    [
+      "absence",
+      1.217,
+      1.617
+    ],
+    [
+      "of",
+      1.697,
+      1.777
+    ],
+    [
+      "choice.",
+      1.857,
+      2.577
+    ],
+    [
+      "Fresh",
+      2.817,
+      3.057
+    ],
+    [
+      "jacket,",
+      3.137,
+      3.737
+    ],
+    [
+      "same",
+      3.937,
+      4.177
+    ],
+    [
+      "valuation.",
+      4.257,
+      5.021
+    ]
+  ],
+  "trimmed_lead_s": 0.063
+}

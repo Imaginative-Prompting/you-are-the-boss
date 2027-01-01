@@ -1,0 +1,233 @@
+/* ============================================================================
+   ONE PLACE PER CORNER (with src/ui/hud-director.js)
+   In a fight one has to see the fight. Every small panel used to pick its own
+   corner, so they lay on top of each other. Here each corner has one place:
+     beside the ticker  · what the market says
+     upper left         · who joined, what to learn, what they learned
+     upper right        · slide, mute, audit, split times, practice
+     under his bars     · why that hit or missed
+     lower right        · news from the call, beside the tiles, never on them
+   The director lets one panel at a time into each place; the others wait.
+   ============================================================================ */
+
+:root {
+  --hs-lesson-top: calc(var(--wl-top-inset, 36px) + 104px);
+  --hs-rail: calc(var(--wl-right-inset, 164px) + 18px);
+  --hs-side-top: calc(var(--wl-top-inset, 36px) + 46px);
+  --hs-why-top: calc(var(--wl-top-inset, 36px) + 114px);
+  --hs-news-bottom: 26px;
+  /* what is free between his bars / the attack plate and the edge of the picture */
+  --hs-news-width: calc((100vw - var(--wl-right-inset, 164px)) / 2 - clamp(455px, 37vw, 680px) / 2 - 30px);
+  --hs-plate: clamp(296px, 21.5vw, 384px);
+  --hs-his-width: min(clamp(390px, 34vw, 510px), calc(100vw - var(--wl-right-inset, 164px) - 556px));
+}
+
+/* A panel that has to wait for its turn */
+[data-hud-wait]:not(.is-paused) {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+.vrdt-side-col > [data-hud-wait] { display: none !important; }
+
+/* The bars and the attack plate belong to a fight, not to the loading screen or the title */
+html[data-hud="menu"] #boss-hud-root .bh-stage,
+html[data-hud="scene"] #boss-hud-root .bh-stage { visibility: hidden !important; opacity: 0 !important; }
+
+/* "Recap" is for after the run; on the title it lay on the key hints, in the opening on his name */
+html[data-hud]:not([data-hud="end"]) .wl-recap-toggle { display: none !important; }
+
+/* ---- Said elsewhere already: left out while fighting ---- */
+html[data-hud="fight"] .bh-grade-pill,              /* the ticker says it */
+html[data-hud="fight"] .bh-reason-feed,             /* the word at the target says it */
+html[data-hud="fight"] .bh-synergy-banner,          /* the synergy card says it */
+html[data-hud="fight"]:not([data-practice]) .bh-coach-tip, /* the teaching card says it */
+html[data-hud="fight"] .ov-callout-slot,            /* the word at the target says it */
+html[data-hud="fight"] .ov-practice-pill,           /* the badge upper right says it */
+html[data-hud="fight"] .ov-onboarding,              /* the teaching card says it */
+html[data-hud="fight"] .vrdt-receipt,               /* the severance slip says it */
+html[data-hud="fight"] .wl-org-dock.is-compact-hud, /* key 3 on the attack plate says it */
+html[data-hud="fight"] .wl-lobby-toast,             /* it lay on the opponent's name; the notice lower right says it */
+html[data-hud="fight"] .wl-rail-alive-pill,         /* STAFF LEFT upper right says it */
+html[data-hud="fight"] #wl-polls-hud-root .wl-pill-row,
+html[data-hud="fight"] .kn-micro-bar { display: none !important; }
+
+/* The practice panel lists the same twelve moves: one list is enough */
+html[data-hud="fight"][data-practice] #onboarding-coach-root,
+html[data-hud="fight"][data-practice] #wl-polls-hud-root { display: none !important; }
+html[data-hud="fight"][data-practice] .kn-micro-bar { display: flex !important; }
+/* It says "you can't die" itself, tells what just happened, and scrolls where a laptop's window is too low for it */
+html[data-practice]:has(.opl-dock:not(.opl-hidden)) .bh-practice-badge { display: none !important; }
+html[data-hud="fight"][data-practice] .ov-ticker-slot { display: none !important; }
+html[data-hud="fight"] .opl-dock { max-height: calc(100vh - var(--hs-side-top) - 58px); overflow-y: auto; }
+html[data-practice] { --hs-news-bottom: 54px; }
+@media (max-height: 800px) { html[data-practice] .wl-replay-pip { display: none !important; } } /* the practice panel reaches that far down */
+
+/* There is one word at the target at a time now, so it can be large enough to read */
+html[data-hud] .bh-float-tag { font-size: 13px; padding: 2px 8px; }
+
+/* ---- Beside the ticker ---- */
+html[data-hud="fight"] .ov-ticker-slot { top: 12px; left: 294px; }
+
+/* ---- Upper left: one lesson at a time ---- */
+html[data-hud="fight"] .ov-root .ov-challenger-card { top: 104px; bottom: auto; left: 18px; min-width: 320px; }
+html[data-hud="fight"] #onboarding-coach-root,
+html[data-hud="fight"] .kn-callout-zone,
+html[data-hud="fight"] #input-trainer-root { top: var(--hs-lesson-top); left: 18px; }
+html[data-hud="fight"] .kn-callout:not(:first-child) { display: none; } /* the newest is the first */
+
+/* ---- Upper right, left of the call: one at a time, below run and headcount ---- */
+html[data-hud="fight"] .wl-org-slide-card,
+html[data-hud="fight"] .wl-org-mute-banner,
+html[data-hud="fight"] .kn-xray-panel,
+html[data-hud="fight"] .wlc-ledger,
+html[data-hud="fight"] .oc-speedrun-panel,
+html[data-hud="fight"] .oc-run-pill,
+html[data-hud="fight"] .opl-dock { top: var(--hs-side-top); right: var(--hs-rail); }
+html[data-hud="fight"] .wl-music-pill:not(.is-paused) { top: var(--hs-side-top); right: var(--hs-rail); }
+
+/* ---- Under his bars: one reason at a time ---- */
+html[data-hud="fight"] .ov-reason-whisper,
+html[data-hud="fight"] .ov-toast-stack-center { top: 114px; }
+html[data-hud="fight"] .vrdt-composure-pill,
+html[data-hud="fight"] .vrdt-flow-break-banner,
+html[data-hud="fight"] .wlc-rec-banner,
+html[data-hud="fight"] .wl-cam-toast { top: var(--hs-why-top); }
+
+/* ---- Lower right: news from the call, beside the tiles ---- */
+html[data-hud="fight"] #wl-polls-hud-root,
+html[data-hud="fight"] .vrdt-severance-card,
+html[data-hud="fight"] .oc-screenshare-card,
+html[data-hud="fight"] .oc-mutator-toasts,
+html[data-hud="fight"] .wl-toast-mount { right: var(--hs-rail); bottom: var(--hs-news-bottom); }
+html[data-hud="fight"] .wl-toast-mount .wl-toast-card:not(:last-child),
+html[data-hud="fight"] .oc-mutator-toasts .oc-mutator-toast:not(:last-child),
+html[data-hud="fight"] .ov-toast-stack .ov-toast:not(:last-child) { display: none; }
+html[data-hud="fight"] .ov-toast-stack { top: auto; right: 18px; bottom: var(--hs-news-bottom); }
+html[data-hud="fight"] #synergy-toast-stack,
+html[data-hud="fight"] .wl-replay-pip { left: auto; right: var(--hs-rail); bottom: var(--hs-news-bottom); }
+html[data-hud="fight"] #synergy-toast-stack .syn-card:not(:first-child) { display: none; }
+html[data-hud="fight"] .vrdt-fac-pill-wrap { top: auto; left: auto; right: var(--hs-rail); bottom: var(--hs-news-bottom); align-items: flex-end; }
+html[data-hud="fight"] .vrdt-fac-toast:not(:last-child) { display: none; }
+/* A laptop's window: everything keeps to the room there is */
+html[data-hud="fight"] .ov-subtitle-dock { width: min(820px, calc(100% - 2 * (var(--hs-plate) + 30px))); }
+html[data-hud="fight"] .ov-reason-whisper { max-width: max(270px, calc(100% - 690px)); border-radius: 16px; }
+html[data-hud="fight"] :is(.ov-toast-stack, #wl-polls-hud-root, .vrdt-severance-card, .oc-screenshare-card, .oc-mutator-toasts,
+  .wl-toast-mount, #synergy-toast-stack, .wl-replay-pip, .vrdt-fac-pill-wrap) { max-width: clamp(250px, var(--hs-news-width), 390px); }
+html[data-hud="fight"][data-narrow] #vrdt-market-hud { flex-direction: column; }
+html[data-hud="fight"][data-narrow] .ov-ticker-slot { top: 104px; left: 18px; }
+/* Both bars stay in the middle until ticker or attack plate would touch them, then they step aside */
+html[data-hud="fight"] .bh-emp-wrap { width: var(--hs-his-width); left: max(50%, calc(296px + var(--hs-his-width) / 2)); }
+html[data-hud="fight"] .bh-boss-wrap { left: max(50%, calc(var(--hs-plate) + 28px + clamp(455px, 37vw, 680px) / 2)); }
+/* Chat open: his column is wide, so the news go above the boss's bar */
+html[data-hud="fight"][data-chat-open] { --hs-news-bottom: 128px; --hs-side-top: calc(var(--wl-top-inset, 36px) + 88px); }
+html[data-hud="fight"][data-chat-open] .wl-toast-mount { display: none; } /* one reads them in the chat */
+
+/* Scenes: captions stand under the picture, not half under the chat, and leave the skip hint free */
+html[data-hud="scene"] .ov-root .ov-subtitle-dock {
+  left: calc((100% - var(--wl-right-inset, 0px)) / 2);
+  width: min(820px, calc(100% - var(--wl-right-inset, 0px) - 680px));
+}
+html[data-hud="scene"][data-narrow] .ov-root .ov-subtitle-dock { bottom: 72px; width: min(820px, calc(100% - var(--wl-right-inset, 0px) - 60px)); }
+
+/* Attack names and his new name in full, not cut off with dots, in a laptop's window */
+@media (max-width: 1520px) {
+  html[data-hud="fight"] .bh-mv-hold { font-family: 'Inter', system-ui, sans-serif; font-size: 9px; letter-spacing: 0; }
+}
+@media (max-width: 1400px) {
+  html[data-hud="fight"] .bh-stage[data-phase="2"] .bh-boss-name { font-size: 12.5px; letter-spacing: 0.05em; }
+}
+
+/* The wall screen's writing must not shine through the stock card */
+html[data-hud="fight"] :is(.vrdt-card, .vrdt-rating) { background: rgba(14, 18, 22, 0.95); }
+
+/* His name and yours stay readable against white flashes and the green of the second form */
+html[data-hud="fight"] .bh-emp-header,
+html[data-hud="fight"] .bh-boss-header {
+  background: linear-gradient(90deg, rgba(6, 9, 12, 0.5), rgba(6, 9, 12, 0.34) 60%, rgba(6, 9, 12, 0.5));
+  border-radius: 3px;
+}
+
+/* Glass behind small panels costs a weak graphics chip a blur per panel and picture;
+   they are nearly opaque, so nobody sees the difference. */
+html[data-hud="fight"] :is(.wl-topbar, .bh-meta-pill, .vrdt-card, .oc-card, .ov-challenger-card, .ov-sub-card, .ov-reason-whisper,
+  .ov-ticker-chip, .ov-toast, .kn-callout, .kn-xray-panel, .syn-card, .wl-toast-card, .wl-poll-card, .vrdt-fac-pill, .opl-dock,
+  .wl-org-dock, .oc-run-pill, .wl-music-pill, .wl-replay-pip, .wl-cam-toast) {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* The end screens: the two buttons go to the empty upper right corner of the
+   picture, off the review card (lower left) and the audit card (lower right). */
+html[data-hud="end"] .wl-recap-toggle {
+  z-index: 46; /* under the menu panels (50), like the button below it */
+  top: calc(var(--wl-top-inset, 48px) + 168px);
+  bottom: auto;
+  left: auto;
+  right: calc(var(--wl-right-inset, 340px) + 22px);
+}
+html[data-hud="end"] #keynote-deck-trigger {
+  top: calc(var(--wl-top-inset, 48px) + 212px);
+  bottom: auto;
+  right: calc(var(--wl-right-inset, 340px) + 22px);
+}
+
+/* After the fight each panel has a place of its own. The buttons stand in two rows, 179 high and 34 from the edge: the review card stands above them, not half behind.
+   To its right, up to the chat, Devon speaks; when nobody speaks any more, the tip for the next run stands there. */
+html[data-hud="end"] { --hs-end-bottom: 226px; --hs-end-left: 408px; }
+html[data-hud="end"]:has(.om-postmatch-dock) .kn-postmortem { bottom: var(--hs-end-bottom); }
+html[data-hud="end"]:has(.om-postmatch-dock) .ov-root .ov-subtitle-dock,
+html[data-hud="end"]:has(.om-postmatch-dock) .opl-delta-card {
+  left: var(--hs-end-left);
+  right: calc(var(--wl-right-inset, 0px) + 24px);
+  bottom: var(--hs-end-bottom);
+  width: auto;
+  transform: none;
+}
+html[data-hud="end"]:has(.om-postmatch-dock) .opl-delta-card { max-width: 460px; right: auto; }
+html[data-hud="end"]:has(.ov-subtitle-dock > *) .opl-delta-card { opacity: 0; pointer-events: none; transform: translateY(14px); }
+/* In a low window the buttons go closer to the edge and the card gets flatter, so its title stays clear of the banner above it */
+@media (max-height: 800px) {
+  html[data-hud="end"] { --hs-end-bottom: 200px; }
+  .om-postmatch-screen { padding-bottom: 12px !important; }
+  html[data-hud="end"] .kn-pm-grid { gap: 4px; margin-bottom: 6px; }
+  html[data-hud="end"] .kn-pm-stat { padding: 2px 7px; }
+}
+/* Losing: two notices about the same thing (the chat says it too) came at once, one over the other and over the new boss's face while he speaks. Now they're narrow, stand at the right edge
+   under the two small buttons, clear of the face, and take turns: first who's the organizer now, then what happened to the old one. */
+html .wl-mode-takeover .wl-stage-viewport :is(.wl-lobby-toast, .wl-transcription-toast) { top: 112px; left: auto; right: 18px; box-sizing: border-box; max-width: 300px; transform: none; }
+html .wl-mode-takeover .wl-stage-viewport .wl-transcription-toast[data-visible="true"] { animation: hsNoticeTurn 12s ease both; }
+html[data-hud="end"]:has(.ov-banner.is-visible) .wl-lobby-toast { opacity: 0 !important; }
+/* It flashed lower right for a tenth of a second at the moment of losing, like the Recap button above, which has had this rule all along. */
+html[data-hud]:not([data-hud="end"]) #keynote-deck-trigger { display: none !important; }
+/* The power reading belongs to the fight; here it lay on the winner's NEW CEO badge. */
+html[data-hud="end"] :is(.vrdt-fac-pill-wrap, .vrdt-fac-pill) { visibility: hidden; }
+@keyframes hsNoticeTurn { 0%, 42% { opacity: 0; visibility: hidden; } 45%, 97% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: hidden; } }
+/* While the last scene still plays, it has the picture to itself: the cards and the two small buttons lay over the boss while he talks into the empty call. They come with the buttons. */
+html[data-hud="end"]:not(:has(.om-postmatch-dock)) :is(.kn-postmortem, .opl-delta-card, .wl-recap-toggle, #keynote-deck-trigger),
+/* And while the big words stand there, they stand alone. */
+html[data-hud="end"]:has(.ov-banner.is-visible) :is(.kn-postmortem, .opl-delta-card, .wl-recap-toggle, #keynote-deck-trigger) { opacity: 0 !important; pointer-events: none; transition: none !important; }
+/* The small window "You're the only one here." stood right on his face; the wall, the big words and the chat say it. The big card offers the same four ways on as the buttons, and those lay over
+   its lower half: as after losing, it only comes when the buttons aren't there. */
+html[data-hud="end"] :is(.wl-solo-card, .vic-wl-solo-card),
+html[data-hud="end"]:has(.om-postmatch-dock) .ov-end-overlay { visibility: hidden; }
+/* The big words stand in the middle of the game's picture, not of the whole window: they ran into the chat and were cut there. */
+html[data-hud="end"] .ov-banner-layer { right: var(--wl-right-inset, 0px); overflow-x: clip; }
+/* On one line at any width: there they'd break in two, at 1440 only while they appear, so they jumped. */
+html[data-hud="end"] .ov-banner { padding-left: 12px; padding-right: 12px; }
+html[data-hud="end"] :is(.ov-banner-title, .ov-banner-ghost) { white-space: nowrap; font-size: clamp(30px, min(4.1vw, (100vw - var(--wl-right-inset, 0px)) * 0.051), 72px); }
+/* "You're the only one here." is said on the wall and under the big words. The chat says it when those have gone. */
+.wl-mode-victory-alone .wl-chat-pinned { transition: opacity 400ms ease; }
+html[data-hud="end"]:has(.ov-banner.is-visible) .wl-mode-victory-alone .wl-chat-pinned { opacity: 0; }
+/* Back on the title the audit card stands above the line that says keyboard or controller. */
+html[data-hud="menu"] .wlc-report-dock { bottom: 76px; }
+
+/* ==== As boss-player saw it, 29 Dec ==== */
+/* The result card of the last one lay over the next one's first words. In scenes it stands lower left, above the skip hint, where nobody stands and nothing is said. */
+html:is([data-short], [data-hud="scene"], [data-hud="end"]) .vrdt-severance-card { right: auto; left: 18px; bottom: 92px; width: 300px; transform: translateX(-28px); }
+html:is([data-short], [data-hud="scene"], [data-hud="end"]) .vrdt-severance-card.visible { transform: none; }
+/* Losing: Jett lies at the right end of the desk and protests, right where the big words stood. They go above him. */
+html[data-hud="end"]:has(.wl-mode-takeover) .ov-banner-layer { align-items: flex-start; padding: calc(var(--wl-top-inset, 200px) + 4px) 0 0; }
+/* The number on Learned lay over the button beside it */
+.wl-chat-tab { white-space: nowrap; }
+.wl-chat-tab-pill { display: inline-block; vertical-align: 1px; }

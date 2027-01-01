@@ -1,0 +1,78 @@
+{
+  "voice": "roger",
+  "text": "All Hands six. Facilities complained about marble damage. I call it open concept renovation.",
+  "seconds": 6.833,
+  "words": [
+    [
+      "All",
+      0.0,
+      0.227
+    ],
+    [
+      "Hands",
+      0.307,
+      0.627
+    ],
+    [
+      "six.",
+      0.787,
+      1.467
+    ],
+    [
+      "Facilities",
+      1.747,
+      2.307
+    ],
+    [
+      "complained",
+      2.387,
+      2.787
+    ],
+    [
+      "about",
+      2.907,
+      3.027
+    ],
+    [
+      "marble",
+      3.187,
+      3.507
+    ],
+    [
+      "damage.",
+      3.587,
+      4.267
+    ],
+    [
+      "I",
+      4.467,
+      4.627
+    ],
+    [
+      "call",
+      4.707,
+      4.867
+    ],
+    [
+      "it",
+      4.987,
+      5.107
+    ],
+    [
+      "open",
+      5.187,
+      5.427
+    ],
+    [
+      "concept",
+      5.587,
+      5.987
+    ],
+    [
+      "renovation.",
+      6.067,
+      6.833
+    ]
+  ],
+  "trimmed_lead_s": 0.173
+}

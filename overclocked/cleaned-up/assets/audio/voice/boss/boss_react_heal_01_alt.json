@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Coffee break is not on the calendar.",
+  "seconds": 2.612,
+  "words": [
+    [
+      "Coffee",
+      0.0,
+      0.318
+    ],
+    [
+      "break",
+      0.398,
+      0.718
+    ],
+    [
+      "is",
+      0.798,
+      1.038
+    ],
+    [
+      "not",
+      1.198,
+      1.518
+    ],
+    [
+      "on",
+      1.678,
+      1.758
+    ],
+    [
+      "the",
+      1.838,
+      1.878
+    ],
+    [
+      "calendar.",
+      1.918,
+      2.612
+    ]
+  ],
+  "trimmed_lead_s": 0.162
+}

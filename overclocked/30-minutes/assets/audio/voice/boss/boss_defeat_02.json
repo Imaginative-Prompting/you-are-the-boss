@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "[shouting] Hey! Do not touch the leather jacket vault!",
+  "seconds": 2.691,
+  "words": [
+    [
+      "[shouting]",
+      0.041,
+      0.061
+    ],
+    [
+      "Hey!",
+      0.066,
+      0.466
+    ],
+    [
+      "Do",
+      0.626,
+      0.786
+    ],
+    [
+      "not",
+      0.946,
+      1.186
+    ],
+    [
+      "touch",
+      1.306,
+      1.426
+    ],
+    [
+      "the",
+      1.506,
+      1.586
+    ],
+    [
+      "leather",
+      1.626,
+      1.826
+    ],
+    [
+      "jacket",
+      1.906,
+      2.226
+    ],
+    [
+      "vault!",
+      2.306,
+      2.691
+    ]
+  ],
+  "trimmed_lead_s": 0.015
+}

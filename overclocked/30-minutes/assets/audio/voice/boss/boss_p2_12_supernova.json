@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "The next industrial revolution starts right now!",
+  "seconds": 3.614,
+  "words": [
+    [
+      "The",
+      0.148,
+      0.228
+    ],
+    [
+      "next",
+      0.308,
+      0.628
+    ],
+    [
+      "industrial",
+      0.748,
+      1.268
+    ],
+    [
+      "revolution",
+      1.348,
+      1.988
+    ],
+    [
+      "starts",
+      2.068,
+      2.548
+    ],
+    [
+      "right",
+      2.708,
+      2.948
+    ],
+    [
+      "now!",
+      3.028,
+      3.614
+    ]
+  ],
+  "trimmed_lead_s": 0.012
+}

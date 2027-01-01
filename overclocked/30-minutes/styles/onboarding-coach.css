@@ -1,0 +1,261 @@
+/*
+ * OVERCLOCKED: THE LAST ALL-HANDS — Onboarding Teleprompter & Practice Mastery Coach
+ * Owner: Session 99 (src/ui/onboarding-coach.js)
+ * Zero-obstruction upper-left Obsidian/Emerald Silicon-Gothic styling (z-index: 18).
+ * Strictly below WorkLink (20), Cinematics (30), Overlays (40), Menus (50).
+ */
+
+#onboarding-coach-root {
+  position: fixed;
+  top: calc(var(--wl-top-inset, 36px) + 252px);
+  left: 18px;
+  width: 288px;
+  z-index: 18;
+  pointer-events: none;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #e8f1ec;
+  user-select: none;
+}
+
+#onboarding-coach-root.oc-hidden {
+  display: none;
+}
+
+.oc-card {
+  background: linear-gradient(165deg, rgba(10, 15, 19, 0.88), rgba(6, 10, 13, 0.84));
+  border: 1px solid rgba(0, 240, 128, 0.28);
+  border-top: 2px solid #00f080;
+  border-radius: 8px;
+  padding: 10px 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.52), 0 0 18px rgba(0, 240, 128, 0.08);
+  backdrop-filter: blur(8px);
+  transition: opacity 220ms ease, transform 220ms ease, border-color 180ms ease;
+}
+
+.oc-card.oc-phase2 {
+  border-color: rgba(230, 184, 76, 0.42);
+  border-top-color: #f4d06f;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.56), 0 0 22px rgba(0, 240, 168, 0.14);
+}
+
+.oc-card.oc-completed-flash {
+  border-color: #4cff1a;
+  box-shadow: 0 0 26px rgba(76, 255, 26, 0.42);
+}
+
+.oc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.oc-eyebrow {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #00f080;
+}
+
+.oc-card.oc-phase2 .oc-eyebrow {
+  color: #f4d06f;
+}
+
+.oc-dismiss-btn {
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #9fb0a7;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.oc-dismiss-btn:hover {
+  color: #ffffff;
+  border-color: rgba(0, 240, 128, 0.45);
+}
+
+.oc-title {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #f4faf7;
+  margin: 0 0 4px 0;
+}
+
+.oc-desc {
+  font-size: 11.5px;
+  line-height: 1.42;
+  color: #b8c9c0;
+  margin: 0 0 7px 0;
+}
+
+.oc-keys-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.oc-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(0, 240, 128, 0.14);
+  border: 1px solid rgba(0, 240, 128, 0.42);
+  color: #6bffb8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+#onboarding-coach-root[data-input-mode="gamepad"] .oc-kbd {
+  border-radius: 999px;
+  background: rgba(94, 168, 255, 0.18);
+  border-color: rgba(124, 192, 255, 0.55);
+  color: #d6ebff;
+}
+
+.oc-key-label {
+  font-size: 11px;
+  color: #dce9e2;
+  margin-right: 4px;
+}
+
+.oc-progress-bar {
+  margin-top: 8px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+
+.oc-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #059669, #00f080, #a3ff6b);
+  transition: width 260ms ease;
+}
+
+/* Practice Mode 12-Move Mastery Checklist */
+.oc-practice-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3px;
+  margin-top: 6px;
+  max-height: 288px;
+  overflow-y: auto;
+}
+
+.oc-move-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid transparent;
+  font-size: 10.5px;
+  color: #a9bbb2;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.oc-move-row.oc-done {
+  background: rgba(0, 240, 128, 0.11);
+  border-color: rgba(0, 240, 128, 0.34);
+  color: #e6fff2;
+}
+
+.oc-move-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.oc-check {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 800;
+  color: transparent;
+  flex-shrink: 0;
+}
+
+.oc-move-row.oc-done .oc-check {
+  background: #00f080;
+  border-color: #00f080;
+  color: #04120a;
+}
+
+.oc-move-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.oc-move-bind {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9.5px;
+  color: #7ee8b2;
+  flex-shrink: 0;
+}
+
+.oc-reason-pill {
+  margin-top: 7px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  background: rgba(230, 184, 76, 0.12);
+  border: 1px solid rgba(230, 184, 76, 0.35);
+  font-size: 10.5px;
+  line-height: 1.35;
+  color: #ffe8a3;
+}
+
+.oc-reason-pill.oc-reason-good {
+  background: rgba(0, 240, 128, 0.12);
+  border-color: rgba(0, 240, 128, 0.38);
+  color: #a9ffd4;
+}
+
+.oc-practice-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+  pointer-events: auto;
+}
+
+.oc-prac-btn {
+  flex: 1;
+  background: rgba(0, 240, 128, 0.12);
+  border: 1px solid rgba(0, 240, 128, 0.36);
+  color: #dcfdf0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 5px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.oc-prac-btn:hover {
+  background: rgba(0, 240, 128, 0.24);
+  color: #ffffff;
+}

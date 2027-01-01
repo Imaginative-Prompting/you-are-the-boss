@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Notice the exponential curve. No questions on the Y axis.",
+  "seconds": 4.445,
+  "words": [
+    [
+      "Notice",
+      0.133,
+      0.453
+    ],
+    [
+      "the",
+      0.533,
+      0.613
+    ],
+    [
+      "exponential",
+      0.693,
+      1.413
+    ],
+    [
+      "curve.",
+      1.573,
+      2.293
+    ],
+    [
+      "No",
+      2.533,
+      2.613
+    ],
+    [
+      "questions",
+      2.773,
+      3.173
+    ],
+    [
+      "on",
+      3.253,
+      3.333
+    ],
+    [
+      "the",
+      3.373,
+      3.413
+    ],
+    [
+      "Y",
+      3.493,
+      3.733
+    ],
+    [
+      "axis.",
+      4.013,
+      4.445
+    ]
+  ],
+  "trimmed_lead_s": 0.187
+}

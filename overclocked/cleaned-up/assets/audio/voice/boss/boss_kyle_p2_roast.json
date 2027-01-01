@@ -1,0 +1,73 @@
+{
+  "voice": "roger",
+  "text": "Six liquid cooled wings and you are still checking the frame time graph?!",
+  "seconds": 4.751,
+  "words": [
+    [
+      "Six",
+      0.305,
+      0.625
+    ],
+    [
+      "liquid",
+      0.785,
+      1.105
+    ],
+    [
+      "cooled",
+      1.185,
+      1.425
+    ],
+    [
+      "wings",
+      1.505,
+      1.825
+    ],
+    [
+      "and",
+      1.905,
+      1.985
+    ],
+    [
+      "you",
+      2.065,
+      2.145
+    ],
+    [
+      "are",
+      2.265,
+      2.385
+    ],
+    [
+      "still",
+      2.465,
+      2.865
+    ],
+    [
+      "checking",
+      3.025,
+      3.345
+    ],
+    [
+      "the",
+      3.425,
+      3.505
+    ],
+    [
+      "frame",
+      3.585,
+      3.825
+    ],
+    [
+      "time",
+      3.905,
+      4.145
+    ],
+    [
+      "graph?!",
+      4.225,
+      4.751
+    ]
+  ],
+  "trimmed_lead_s": 0.015
+}

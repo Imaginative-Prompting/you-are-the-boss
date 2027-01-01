@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Five tiles dark! Analysts are upgrading us to strong buy!",
+  "seconds": 4.591,
+  "words": [
+    [
+      "Five",
+      0.136,
+      0.376
+    ],
+    [
+      "tiles",
+      0.536,
+      0.856
+    ],
+    [
+      "dark!",
+      1.016,
+      1.696
+    ],
+    [
+      "Analysts",
+      1.896,
+      2.376
+    ],
+    [
+      "are",
+      2.496,
+      2.616
+    ],
+    [
+      "upgrading",
+      2.696,
+      3.096
+    ],
+    [
+      "us",
+      3.176,
+      3.256
+    ],
+    [
+      "to",
+      3.376,
+      3.496
+    ],
+    [
+      "strong",
+      3.696,
+      3.896
+    ],
+    [
+      "buy!",
+      3.976,
+      4.591
+    ]
+  ],
+  "trimmed_lead_s": 0.024
+}

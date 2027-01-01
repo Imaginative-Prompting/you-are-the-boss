@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Out of breath already? Low compute density.",
+  "seconds": 3.686,
+  "words": [
+    [
+      "Out",
+      0.532,
+      0.692
+    ],
+    [
+      "of",
+      0.772,
+      0.852
+    ],
+    [
+      "breath",
+      0.932,
+      1.092
+    ],
+    [
+      "already?",
+      1.172,
+      1.972
+    ],
+    [
+      "Low",
+      2.292,
+      2.452
+    ],
+    [
+      "compute",
+      2.532,
+      2.932
+    ],
+    [
+      "density.",
+      3.012,
+      3.686
+    ]
+  ],
+  "trimmed_lead_s": 0.028
+}

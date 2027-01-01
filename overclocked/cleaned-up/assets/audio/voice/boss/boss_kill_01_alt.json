@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Headcount optimized. Stock is up four percent.",
+  "seconds": 3.342,
+  "words": [
+    [
+      "Headcount",
+      0.087,
+      0.567
+    ],
+    [
+      "optimized.",
+      0.727,
+      1.647
+    ],
+    [
+      "Stock",
+      1.847,
+      2.167
+    ],
+    [
+      "is",
+      2.207,
+      2.247
+    ],
+    [
+      "up",
+      2.327,
+      2.487
+    ],
+    [
+      "four",
+      2.567,
+      2.647
+    ],
+    [
+      "percent.",
+      2.727,
+      3.342
+    ]
+  ],
+  "trimmed_lead_s": 0.073
+}

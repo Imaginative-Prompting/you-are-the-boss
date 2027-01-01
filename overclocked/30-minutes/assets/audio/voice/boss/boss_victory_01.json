@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Look at those margins. Zero payroll. Infinite runway.",
+  "seconds": 3.987,
+  "words": [
+    [
+      "Look",
+      0.033,
+      0.193
+    ],
+    [
+      "at",
+      0.233,
+      0.273
+    ],
+    [
+      "those",
+      0.393,
+      0.513
+    ],
+    [
+      "margins.",
+      0.593,
+      1.353
+    ],
+    [
+      "Zero",
+      1.553,
+      1.873
+    ],
+    [
+      "payroll.",
+      2.033,
+      2.593
+    ],
+    [
+      "Infinite",
+      2.753,
+      3.233
+    ],
+    [
+      "runway.",
+      3.313,
+      3.987
+    ]
+  ],
+  "trimmed_lead_s": 0.047
+}

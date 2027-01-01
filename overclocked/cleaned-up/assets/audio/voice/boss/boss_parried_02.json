@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Okay, that frame data was clean.",
+  "seconds": 3.041,
+  "words": [
+    [
+      "Okay,",
+      0.124,
+      1.084
+    ],
+    [
+      "that",
+      1.164,
+      1.404
+    ],
+    [
+      "frame",
+      1.484,
+      1.724
+    ],
+    [
+      "data",
+      1.804,
+      2.044
+    ],
+    [
+      "was",
+      2.164,
+      2.284
+    ],
+    [
+      "clean.",
+      2.564,
+      3.041
+    ]
+  ],
+  "trimmed_lead_s": 0.036
+}

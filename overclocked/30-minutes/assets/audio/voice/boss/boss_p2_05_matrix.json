@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Matrix Core barrage! Electrons go in, value comes out!",
+  "seconds": 4.787,
+  "words": [
+    [
+      "Matrix",
+      0.356,
+      0.596
+    ],
+    [
+      "Core",
+      0.676,
+      0.916
+    ],
+    [
+      "barrage!",
+      0.996,
+      1.876
+    ],
+    [
+      "Electrons",
+      2.036,
+      2.596
+    ],
+    [
+      "go",
+      2.676,
+      2.836
+    ],
+    [
+      "in,",
+      2.916,
+      3.396
+    ],
+    [
+      "value",
+      3.476,
+      3.876
+    ],
+    [
+      "comes",
+      3.956,
+      4.276
+    ],
+    [
+      "out!",
+      4.356,
+      4.787
+    ]
+  ],
+  "trimmed_lead_s": 0.044
+}

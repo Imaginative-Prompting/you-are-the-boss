@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Eleven months? Shame about that vesting cliff.",
+  "seconds": 3.476,
+  "words": [
+    [
+      "Eleven",
+      0.041,
+      0.361
+    ],
+    [
+      "months?",
+      0.521,
+      1.321
+    ],
+    [
+      "Shame",
+      1.641,
+      1.881
+    ],
+    [
+      "about",
+      1.961,
+      2.201
+    ],
+    [
+      "that",
+      2.281,
+      2.361
+    ],
+    [
+      "vesting",
+      2.441,
+      2.841
+    ],
+    [
+      "cliff.",
+      2.921,
+      3.476
+    ]
+  ],
+  "trimmed_lead_s": 0.119
+}

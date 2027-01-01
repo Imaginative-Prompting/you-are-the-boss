@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Emergency emerald lighting? Honestly, the penthouse looks better this way.",
+  "seconds": 5.485,
+  "words": [
+    [
+      "Emergency",
+      0.402,
+      1.202
+    ],
+    [
+      "emerald",
+      1.362,
+      1.682
+    ],
+    [
+      "lighting?",
+      1.762,
+      2.442
+    ],
+    [
+      "Honestly,",
+      2.722,
+      3.682
+    ],
+    [
+      "the",
+      3.762,
+      3.842
+    ],
+    [
+      "penthouse",
+      3.962,
+      4.322
+    ],
+    [
+      "looks",
+      4.442,
+      4.562
+    ],
+    [
+      "better",
+      4.682,
+      4.802
+    ],
+    [
+      "this",
+      4.922,
+      5.042
+    ],
+    [
+      "way.",
+      5.122,
+      5.485
+    ]
+  ],
+  "trimmed_lead_s": 0.078
+}

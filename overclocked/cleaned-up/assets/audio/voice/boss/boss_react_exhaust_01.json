@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Out of bandwidth already?",
+  "seconds": 1.88,
+  "words": [
+    [
+      "Out",
+      0.23,
+      0.39
+    ],
+    [
+      "of",
+      0.47,
+      0.55
+    ],
+    [
+      "bandwidth",
+      0.63,
+      1.11
+    ],
+    [
+      "already?",
+      1.19,
+      1.88
+    ]
+  ],
+  "trimmed_lead_s": 0.01
+}

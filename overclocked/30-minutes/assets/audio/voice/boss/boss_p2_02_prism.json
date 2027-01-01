@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Full PrismTrace! Watch the bounces!",
+  "seconds": 3.199,
+  "words": [
+    [
+      "Full",
+      0.403,
+      0.456
+    ],
+    [
+      "PrismTrace!",
+      0.616,
+      1.696
+    ],
+    [
+      "Watch",
+      1.896,
+      2.136
+    ],
+    [
+      "the",
+      2.216,
+      2.296
+    ],
+    [
+      "bounces!",
+      2.376,
+      3.199
+    ]
+  ],
+  "trimmed_lead_s": 0.024
+}

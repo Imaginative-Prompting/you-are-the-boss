@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Sixty direct reports! Zero layers of mercy!",
+  "seconds": 3.453,
+  "words": [
+    [
+      "Sixty",
+      0.153,
+      0.473
+    ],
+    [
+      "direct",
+      0.553,
+      0.873
+    ],
+    [
+      "reports!",
+      1.153,
+      1.673
+    ],
+    [
+      "Zero",
+      1.913,
+      2.233
+    ],
+    [
+      "layers",
+      2.313,
+      2.633
+    ],
+    [
+      "of",
+      2.713,
+      2.793
+    ],
+    [
+      "mercy!",
+      2.873,
+      3.453
+    ]
+  ],
+  "trimmed_lead_s": 0.007
+}

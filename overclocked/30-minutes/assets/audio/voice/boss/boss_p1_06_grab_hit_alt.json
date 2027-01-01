@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Sign the severance. See? It just works.",
+  "seconds": 3.143,
+  "words": [
+    [
+      "Sign",
+      0.096,
+      0.336
+    ],
+    [
+      "the",
+      0.376,
+      0.416
+    ],
+    [
+      "severance.",
+      0.496,
+      1.256
+    ],
+    [
+      "See?",
+      1.456,
+      1.896
+    ],
+    [
+      "It",
+      2.096,
+      2.256
+    ],
+    [
+      "just",
+      2.336,
+      2.496
+    ],
+    [
+      "works.",
+      2.576,
+      3.143
+    ]
+  ],
+  "trimmed_lead_s": 0.144
+}

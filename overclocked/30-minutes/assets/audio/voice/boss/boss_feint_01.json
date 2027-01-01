@@ -1,0 +1,23 @@
+{
+  "voice": "roger",
+  "text": "Made you flinch.",
+  "seconds": 1.615,
+  "words": [
+    [
+      "Made",
+      0.475,
+      0.715
+    ],
+    [
+      "you",
+      0.795,
+      0.875
+    ],
+    [
+      "flinch.",
+      0.955,
+      1.615
+    ]
+  ],
+  "trimmed_lead_s": 0.085
+}

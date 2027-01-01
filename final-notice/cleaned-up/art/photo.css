@@ -1,0 +1,113 @@
+#ui.fn-photograph > :not(.fn-viewfinder) {display:none !important}
+.fn-viewfinder {
+  position:absolute;
+  inset:0;
+  z-index:100;
+  cursor:grab;
+  touch-action:none;
+  user-select:none;
+  pointer-events:auto;
+  color:#ffeed0;
+  font:500 clamp(14px,1.1vw,26px)/1.1 'Barlow Semi Condensed',system-ui,sans-serif;
+  text-shadow:0 1px 5px #000,0 2px 14px #000b;
+  background:linear-gradient(#060916c9,transparent 17%, transparent 83%, #060916dc);
+}
+.fn-viewfinder[hidden] {display:none}
+.fn-viewfinder:active {cursor:grabbing}
+.fn-viewfinder.silent {background:transparent;cursor:none}
+.fn-viewfinder.silent > :not(.vf-cover) {display:none !important}
+.fn-viewfinder canvas.vf-cover {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fn-viewfinder.report button.vf-cover {color:#ffd58a}
+.fn-viewfinder.report button.vf-cover kbd {border-color:#f7d59c;background-color:#70401f}
+.fn-viewfinder .vf-head {
+  display:flex;
+  position:absolute;
+  inset:3.6vh 3vw auto;
+  align-items:center;
+  gap:1em;
+}
+.fn-viewfinder .vf-symbol {
+  color:#f6cf84;
+  width:3.3em;
+  filter:drop-shadow(0 1px 6px #0007);
+}
+.fn-viewfinder .vf-name .vf-subject {
+  font:500 1.3em/1.15 Cinzel,Georgia,serif;
+  letter-spacing:.04em;
+}
+.fn-viewfinder small {font-size:.82em;letter-spacing:.22em;text-transform:uppercase;color:#ffd48b}
+.fn-viewfinder .vf-name {margin-right:auto}
+.fn-viewfinder .vf-readout {
+  font-variant-numeric:tabular-nums;
+  letter-spacing:.08em;
+  align-self:center;
+  margin-right:.35em;
+}
+.fn-viewfinder button {
+  appearance:none;
+  border:0;
+  background:none;
+  color:inherit;
+  padding:.55em .4em;
+  cursor:pointer;
+  font:inherit;
+  text-shadow:inherit;
+}
+.fn-viewfinder .vf-hints {
+  position:absolute;
+  inset:auto 2vw 3vh;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.3em clamp(.3em,1.5vw,2em);
+}
+.fn-viewfinder .vf-hints > span, .fn-viewfinder button {
+  display:inline-flex;
+  align-items:center;
+  gap:.5em;
+  white-space:nowrap;
+}
+.fn-viewfinder kbd {
+  font:600 .86em/1.25 'Barlow Semi Condensed',system-ui,sans-serif;
+  display:inline-block;
+  min-width:1.5em;
+  text-align:center;
+  border:1px solid #ffe5b389;
+  background:#090e20a8;
+  color:#f7d59c;
+  padding:.12em .3em;
+  border-radius:.2em;
+  font-variant-numeric:tabular-nums;
+}
+.fn-viewfinder .vf-second svg {display:block;height:1.25em;width:auto}
+.fn-viewfinder kbd[hidden] {display:none}
+.fn-viewfinder button:hover {color:#ffd58a}
+.fn-viewfinder button:hover kbd {border-color:#f7d59c;background:#46331e}
+.fn-viewfinder .vf-save {
+  color:#141521;
+  text-shadow:none;
+  padding:.48em .93em;
+  background:linear-gradient(#ffebc7,#e1b56d);
+  box-shadow:inset 0 0 0 2px #ffedb783,0 1px 9px #0005;
+  font-weight:600;
+}
+.fn-viewfinder .vf-save kbd {background:none;color:inherit;border-color:#141521a8}
+.fn-viewfinder .vf-save:hover {color:#141521;background:#ffedb7}
+.fn-viewfinder .vf-save:hover kbd {background:none;border-color:#141521}
+.fn-viewfinder .vf-confirm {
+  position:absolute;
+  bottom:14%;
+  left:50%;
+  transform:translate(-50%,0);
+  opacity:0;
+  background:#111626dc;
+  padding:.55em 1.3em;
+  border-block:1px solid #ffd58a80;
+  transition:opacity .15s;
+}
+.fn-viewfinder .vf-confirm.on {opacity:1}
+@media (max-width:990px) {
+  .fn-viewfinder .vf-readout {display:none}
+  .fn-viewfinder .vf-hints {gap:.2em .5em}
+}

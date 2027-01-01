@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Careful, that is calfskin!",
+  "seconds": 2.023,
+  "words": [
+    [
+      "Careful,",
+      0.07,
+      0.67
+    ],
+    [
+      "that",
+      0.79,
+      0.87
+    ],
+    [
+      "is",
+      0.95,
+      1.11
+    ],
+    [
+      "calfskin!",
+      1.15,
+      2.023
+    ]
+  ],
+  "trimmed_lead_s": 0.01
+}

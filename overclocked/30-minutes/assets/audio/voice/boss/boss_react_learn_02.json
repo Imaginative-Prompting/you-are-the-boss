@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Roadmap pivot! Keep up.",
+  "seconds": 2.012,
+  "words": [
+    [
+      "Roadmap",
+      0.1,
+      0.5
+    ],
+    [
+      "pivot!",
+      0.58,
+      1.18
+    ],
+    [
+      "Keep",
+      1.38,
+      1.54
+    ],
+    [
+      "up.",
+      1.7,
+      2.012
+    ]
+  ],
+  "trimmed_lead_s": 0.06
+}

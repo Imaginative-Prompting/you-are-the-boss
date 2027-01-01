@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Who authorized a parry in the spec?!",
+  "seconds": 2.419,
+  "words": [
+    [
+      "Who",
+      0.063,
+      0.303
+    ],
+    [
+      "authorized",
+      0.383,
+      0.863
+    ],
+    [
+      "a",
+      0.943,
+      1.103
+    ],
+    [
+      "parry",
+      1.223,
+      1.503
+    ],
+    [
+      "in",
+      1.543,
+      1.583
+    ],
+    [
+      "the",
+      1.663,
+      1.743
+    ],
+    [
+      "spec?!",
+      1.823,
+      2.419
+    ]
+  ],
+  "trimmed_lead_s": 0.017
+}

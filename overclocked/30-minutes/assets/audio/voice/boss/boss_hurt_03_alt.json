@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "That just dipped the stock two percent!",
+  "seconds": 2.207,
+  "words": [
+    [
+      "That",
+      0.028,
+      0.188
+    ],
+    [
+      "just",
+      0.308,
+      0.428
+    ],
+    [
+      "dipped",
+      0.508,
+      0.668
+    ],
+    [
+      "the",
+      0.748,
+      0.828
+    ],
+    [
+      "stock",
+      1.028,
+      1.228
+    ],
+    [
+      "two",
+      1.308,
+      1.388
+    ],
+    [
+      "percent!",
+      1.468,
+      2.207
+    ]
+  ],
+  "trimmed_lead_s": 0.052
+}

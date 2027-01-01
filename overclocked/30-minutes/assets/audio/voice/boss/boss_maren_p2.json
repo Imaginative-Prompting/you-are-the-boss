@@ -1,0 +1,83 @@
+{
+  "voice": "roger",
+  "text": "Only you could push me past the thermal envelope, Maren! Behold our final tape out!",
+  "seconds": 5.634,
+  "words": [
+    [
+      "Only",
+      0.426,
+      0.47
+    ],
+    [
+      "you",
+      0.55,
+      0.79
+    ],
+    [
+      "could",
+      0.87,
+      1.03
+    ],
+    [
+      "push",
+      1.11,
+      1.27
+    ],
+    [
+      "me",
+      1.35,
+      1.43
+    ],
+    [
+      "past",
+      1.51,
+      1.75
+    ],
+    [
+      "the",
+      1.83,
+      1.91
+    ],
+    [
+      "thermal",
+      1.99,
+      2.31
+    ],
+    [
+      "envelope,",
+      2.39,
+      2.83
+    ],
+    [
+      "Maren!",
+      2.87,
+      3.47
+    ],
+    [
+      "Behold",
+      3.75,
+      4.23
+    ],
+    [
+      "our",
+      4.31,
+      4.55
+    ],
+    [
+      "final",
+      4.63,
+      4.95
+    ],
+    [
+      "tape",
+      5.07,
+      5.19
+    ],
+    [
+      "out!",
+      5.27,
+      5.634
+    ]
+  ],
+  "trimmed_lead_s": 0.01
+}

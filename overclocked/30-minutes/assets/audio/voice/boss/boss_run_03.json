@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "An unscheduled compliance audit on run three? Lock the elevator.",
+  "seconds": 4.441,
+  "words": [
+    [
+      "An",
+      0.0,
+      0.158
+    ],
+    [
+      "unscheduled",
+      0.238,
+      0.878
+    ],
+    [
+      "compliance",
+      0.958,
+      1.518
+    ],
+    [
+      "audit",
+      1.598,
+      1.838
+    ],
+    [
+      "on",
+      1.918,
+      1.998
+    ],
+    [
+      "run",
+      2.078,
+      2.238
+    ],
+    [
+      "three?",
+      2.398,
+      3.078
+    ],
+    [
+      "Lock",
+      3.358,
+      3.598
+    ],
+    [
+      "the",
+      3.638,
+      3.678
+    ],
+    [
+      "elevator.",
+      3.758,
+      4.441
+    ]
+  ],
+  "trimmed_lead_s": 0.082
+}

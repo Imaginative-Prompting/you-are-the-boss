@@ -1,0 +1,23 @@
+{
+  "voice": "roger",
+  "text": "Watch the glasses!",
+  "seconds": 1.276,
+  "words": [
+    [
+      "Watch",
+      0.079,
+      0.319
+    ],
+    [
+      "the",
+      0.359,
+      0.399
+    ],
+    [
+      "glasses!",
+      0.479,
+      1.276
+    ]
+  ],
+  "trimmed_lead_s": 0.001
+}

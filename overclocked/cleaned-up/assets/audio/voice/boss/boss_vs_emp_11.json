@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Quinn Hale, Compliance? Who sent you the WorkLink invite?",
+  "seconds": 4.007,
+  "words": [
+    [
+      "Quinn",
+      0.054,
+      0.294
+    ],
+    [
+      "Hale,",
+      0.454,
+      0.894
+    ],
+    [
+      "Compliance?",
+      1.014,
+      2.054
+    ],
+    [
+      "Who",
+      2.294,
+      2.454
+    ],
+    [
+      "sent",
+      2.534,
+      2.614
+    ],
+    [
+      "you",
+      2.694,
+      2.774
+    ],
+    [
+      "the",
+      2.854,
+      2.934
+    ],
+    [
+      "WorkLink",
+      3.054,
+      3.334
+    ],
+    [
+      "invite?",
+      3.414,
+      4.007
+    ]
+  ],
+  "trimmed_lead_s": 0.026
+}

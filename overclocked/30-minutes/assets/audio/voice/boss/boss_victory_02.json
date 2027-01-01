@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Hello? Anyone still on the bridge? Good talk.",
+  "seconds": 3.396,
+  "words": [
+    [
+      "Hello?",
+      0.016,
+      0.336
+    ],
+    [
+      "Anyone",
+      0.896,
+      1.216
+    ],
+    [
+      "still",
+      1.296,
+      1.456
+    ],
+    [
+      "on",
+      1.496,
+      1.536
+    ],
+    [
+      "the",
+      1.616,
+      1.656
+    ],
+    [
+      "bridge?",
+      1.696,
+      2.416
+    ],
+    [
+      "Good",
+      2.736,
+      2.896
+    ],
+    [
+      "talk.",
+      3.056,
+      3.396
+    ]
+  ],
+  "trimmed_lead_s": 0.064
+}

@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "That jacket is archival!",
+  "seconds": 1.953,
+  "words": [
+    [
+      "That",
+      0.07,
+      0.31
+    ],
+    [
+      "jacket",
+      0.39,
+      0.79
+    ],
+    [
+      "is",
+      0.87,
+      0.95
+    ],
+    [
+      "archival!",
+      1.15,
+      1.953
+    ]
+  ],
+  "trimmed_lead_s": 0.01
+}

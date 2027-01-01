@@ -1,0 +1,73 @@
+{
+  "voice": "roger",
+  "text": "Did you just clip through my hydraulic cylinder?! File a bug report later!",
+  "seconds": 4.739,
+  "words": [
+    [
+      "Did",
+      0.032,
+      0.192
+    ],
+    [
+      "you",
+      0.272,
+      0.432
+    ],
+    [
+      "just",
+      0.552,
+      0.672
+    ],
+    [
+      "clip",
+      0.752,
+      0.992
+    ],
+    [
+      "through",
+      1.112,
+      1.232
+    ],
+    [
+      "my",
+      1.312,
+      1.392
+    ],
+    [
+      "hydraulic",
+      1.512,
+      2.032
+    ],
+    [
+      "cylinder?!",
+      2.112,
+      3.072
+    ],
+    [
+      "File",
+      3.232,
+      3.392
+    ],
+    [
+      "a",
+      3.472,
+      3.552
+    ],
+    [
+      "bug",
+      3.632,
+      3.712
+    ],
+    [
+      "report",
+      3.792,
+      4.192
+    ],
+    [
+      "later!",
+      4.272,
+      4.739
+    ]
+  ],
+  "trimmed_lead_s": 0.048
+}

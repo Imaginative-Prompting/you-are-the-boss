@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "See? It just works.",
+  "seconds": 2.119,
+  "words": [
+    [
+      "See?",
+      0.341,
+      0.645
+    ],
+    [
+      "It",
+      0.885,
+      1.045
+    ],
+    [
+      "just",
+      1.125,
+      1.365
+    ],
+    [
+      "works.",
+      1.445,
+      2.119
+    ]
+  ],
+  "trimmed_lead_s": 0.075
+}

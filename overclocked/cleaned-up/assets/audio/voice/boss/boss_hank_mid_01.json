@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Relax about the terrazzo, Hank! It is tax deductible!",
+  "seconds": 4.054,
+  "words": [
+    [
+      "Relax",
+      0.035,
+      0.515
+    ],
+    [
+      "about",
+      0.595,
+      0.835
+    ],
+    [
+      "the",
+      0.875,
+      0.915
+    ],
+    [
+      "terrazzo,",
+      0.995,
+      1.635
+    ],
+    [
+      "Hank!",
+      1.715,
+      2.195
+    ],
+    [
+      "It",
+      2.355,
+      2.515
+    ],
+    [
+      "is",
+      2.675,
+      2.915
+    ],
+    [
+      "tax",
+      2.995,
+      3.235
+    ],
+    [
+      "deductible!",
+      3.355,
+      4.054
+    ]
+  ],
+  "trimmed_lead_s": 0.045
+}

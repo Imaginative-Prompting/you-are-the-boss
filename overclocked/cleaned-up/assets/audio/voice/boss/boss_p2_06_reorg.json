@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Welcome to PrismVerse! You are now a wireframe asset!",
+  "seconds": 4.274,
+  "words": [
+    [
+      "Welcome",
+      0.135,
+      0.535
+    ],
+    [
+      "to",
+      0.615,
+      0.695
+    ],
+    [
+      "PrismVerse!",
+      0.855,
+      1.855
+    ],
+    [
+      "You",
+      2.055,
+      2.135
+    ],
+    [
+      "are",
+      2.215,
+      2.375
+    ],
+    [
+      "now",
+      2.455,
+      2.775
+    ],
+    [
+      "a",
+      2.895,
+      3.015
+    ],
+    [
+      "wireframe",
+      3.215,
+      3.655
+    ],
+    [
+      "asset!",
+      3.735,
+      4.274
+    ]
+  ],
+  "trimmed_lead_s": 0.025
+}

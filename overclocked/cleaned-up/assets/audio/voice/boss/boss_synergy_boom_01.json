@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Full stack hardware synergy!",
+  "seconds": 2.737,
+  "words": [
+    [
+      "Full",
+      0.196,
+      0.436
+    ],
+    [
+      "stack",
+      0.596,
+      0.916
+    ],
+    [
+      "hardware",
+      1.076,
+      1.636
+    ],
+    [
+      "synergy!",
+      1.796,
+      2.737
+    ]
+  ],
+  "trimmed_lead_s": 0.044
+}

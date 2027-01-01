@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "We are burning runway here. Spin the chair.",
+  "seconds": 2.983,
+  "words": [
+    [
+      "We",
+      0.045,
+      0.125
+    ],
+    [
+      "are",
+      0.245,
+      0.365
+    ],
+    [
+      "burning",
+      0.485,
+      0.765
+    ],
+    [
+      "runway",
+      0.925,
+      1.325
+    ],
+    [
+      "here.",
+      1.405,
+      1.885
+    ],
+    [
+      "Spin",
+      2.045,
+      2.285
+    ],
+    [
+      "the",
+      2.365,
+      2.445
+    ],
+    [
+      "chair.",
+      2.645,
+      2.983
+    ]
+  ],
+  "trimmed_lead_s": 0.035
+}

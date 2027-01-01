@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Wait, the chart was logarithmic, that does not count!",
+  "seconds": 3.78,
+  "words": [
+    [
+      "Wait,",
+      0.143,
+      0.543
+    ],
+    [
+      "the",
+      0.703,
+      0.863
+    ],
+    [
+      "chart",
+      1.023,
+      1.183
+    ],
+    [
+      "was",
+      1.263,
+      1.343
+    ],
+    [
+      "logarithmic,",
+      1.423,
+      2.303
+    ],
+    [
+      "that",
+      2.383,
+      2.543
+    ],
+    [
+      "does",
+      2.663,
+      2.783
+    ],
+    [
+      "not",
+      2.863,
+      3.103
+    ],
+    [
+      "count!",
+      3.183,
+      3.78
+    ]
+  ],
+  "trimmed_lead_s": 0.017
+}

@@ -1,0 +1,73 @@
+{
+  "voice": "roger",
+  "text": "You helped design these busbars, Maren! Feel what they do at full load!",
+  "seconds": 4.753,
+  "words": [
+    [
+      "You",
+      0.2,
+      0.36
+    ],
+    [
+      "helped",
+      0.44,
+      0.6
+    ],
+    [
+      "design",
+      0.84,
+      1.08
+    ],
+    [
+      "these",
+      1.16,
+      1.32
+    ],
+    [
+      "busbars,",
+      1.4,
+      1.92
+    ],
+    [
+      "Maren!",
+      1.96,
+      2.76
+    ],
+    [
+      "Feel",
+      2.84,
+      3.08
+    ],
+    [
+      "what",
+      3.16,
+      3.24
+    ],
+    [
+      "they",
+      3.36,
+      3.48
+    ],
+    [
+      "do",
+      3.56,
+      3.64
+    ],
+    [
+      "at",
+      3.76,
+      3.88
+    ],
+    [
+      "full",
+      3.96,
+      4.12
+    ],
+    [
+      "load!",
+      4.2,
+      4.753
+    ]
+  ],
+  "trimmed_lead_s": 0.04
+}

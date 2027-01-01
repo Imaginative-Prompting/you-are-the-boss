@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Wait for it... full three sixty feedback!",
+  "seconds": 3.884,
+  "words": [
+    [
+      "Wait",
+      0.167,
+      0.407
+    ],
+    [
+      "for",
+      0.487,
+      0.727
+    ],
+    [
+      "it...",
+      0.807,
+      1.367
+    ],
+    [
+      "full",
+      1.847,
+      2.167
+    ],
+    [
+      "three",
+      2.247,
+      2.407
+    ],
+    [
+      "sixty",
+      2.567,
+      2.887
+    ],
+    [
+      "feedback!",
+      3.047,
+      3.884
+    ]
+  ],
+  "trimmed_lead_s": 0.073
+}

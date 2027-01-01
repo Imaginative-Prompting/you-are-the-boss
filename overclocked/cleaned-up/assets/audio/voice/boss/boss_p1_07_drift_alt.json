@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Physical A I! At executive caster speed!",
+  "seconds": 3.612,
+  "words": [
+    [
+      "Physical",
+      0.112,
+      0.592
+    ],
+    [
+      "A",
+      0.672,
+      0.832
+    ],
+    [
+      "I!",
+      0.912,
+      1.632
+    ],
+    [
+      "At",
+      1.712,
+      1.792
+    ],
+    [
+      "executive",
+      1.992,
+      2.432
+    ],
+    [
+      "caster",
+      2.512,
+      2.912
+    ],
+    [
+      "speed!",
+      2.992,
+      3.612
+    ]
+  ],
+  "trimmed_lead_s": 0.048
+}

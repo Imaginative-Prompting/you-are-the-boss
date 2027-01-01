@@ -1,0 +1,63 @@
+{
+  "voice": "roger",
+  "text": "Are those mechanical blue switches?! The acoustics in here are ruined!",
+  "seconds": 4.806,
+  "words": [
+    [
+      "Are",
+      0.008,
+      0.168
+    ],
+    [
+      "those",
+      0.288,
+      0.408
+    ],
+    [
+      "mechanical",
+      0.488,
+      1.208
+    ],
+    [
+      "blue",
+      1.368,
+      1.608
+    ],
+    [
+      "switches?!",
+      1.848,
+      2.808
+    ],
+    [
+      "The",
+      2.848,
+      2.888
+    ],
+    [
+      "acoustics",
+      2.968,
+      3.608
+    ],
+    [
+      "in",
+      3.648,
+      3.688
+    ],
+    [
+      "here",
+      3.768,
+      3.928
+    ],
+    [
+      "are",
+      4.048,
+      4.168
+    ],
+    [
+      "ruined!",
+      4.248,
+      4.806
+    ]
+  ],
+  "trimmed_lead_s": 0.072
+}

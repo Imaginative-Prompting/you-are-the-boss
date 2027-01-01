@@ -1,0 +1,63 @@
+{
+  "voice": "roger",
+  "text": "Gideon. Twelve years of silicon, and you brought a wafer sword.",
+  "seconds": 5.098,
+  "words": [
+    [
+      "Gideon.",
+      0.085,
+      0.805
+    ],
+    [
+      "Twelve",
+      1.285,
+      1.765
+    ],
+    [
+      "years",
+      1.845,
+      2.085
+    ],
+    [
+      "of",
+      2.125,
+      2.165
+    ],
+    [
+      "silicon,",
+      2.325,
+      3.205
+    ],
+    [
+      "and",
+      3.285,
+      3.365
+    ],
+    [
+      "you",
+      3.485,
+      3.605
+    ],
+    [
+      "brought",
+      3.685,
+      3.845
+    ],
+    [
+      "a",
+      3.885,
+      3.925
+    ],
+    [
+      "wafer",
+      4.085,
+      4.485
+    ],
+    [
+      "sword.",
+      4.565,
+      5.098
+    ]
+  ],
+  "trimmed_lead_s": 0.075
+}

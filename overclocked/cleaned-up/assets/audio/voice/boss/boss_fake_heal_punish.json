@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Nice fake sip! I invented bluffing at keynotes!",
+  "seconds": 4.255,
+  "words": [
+    [
+      "Nice",
+      0.379,
+      0.699
+    ],
+    [
+      "fake",
+      0.779,
+      1.019
+    ],
+    [
+      "sip!",
+      1.179,
+      1.779
+    ],
+    [
+      "I",
+      2.059,
+      2.139
+    ],
+    [
+      "invented",
+      2.219,
+      2.859
+    ],
+    [
+      "bluffing",
+      2.939,
+      3.339
+    ],
+    [
+      "at",
+      3.419,
+      3.499
+    ],
+    [
+      "keynotes!",
+      3.619,
+      4.255
+    ]
+  ],
+  "trimmed_lead_s": 0.021
+}

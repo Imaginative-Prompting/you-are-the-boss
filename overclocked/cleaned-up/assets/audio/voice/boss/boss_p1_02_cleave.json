@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Time for your three-sixty review!",
+  "seconds": 2.537,
+  "words": [
+    [
+      "Time",
+      0.097,
+      0.337
+    ],
+    [
+      "for",
+      0.497,
+      0.577
+    ],
+    [
+      "your",
+      0.657,
+      0.897
+    ],
+    [
+      "three-sixty",
+      1.057,
+      1.617
+    ],
+    [
+      "review!",
+      1.697,
+      2.537
+    ]
+  ],
+  "trimmed_lead_s": 0.063
+}

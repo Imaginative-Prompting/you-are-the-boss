@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Red tape on an executive chair?! This is anti innovation!",
+  "seconds": 4.282,
+  "words": [
+    [
+      "Red",
+      0.215,
+      0.375
+    ],
+    [
+      "tape",
+      0.535,
+      0.775
+    ],
+    [
+      "on",
+      0.855,
+      0.935
+    ],
+    [
+      "an",
+      1.015,
+      1.095
+    ],
+    [
+      "executive",
+      1.295,
+      1.735
+    ],
+    [
+      "chair?!",
+      1.815,
+      2.535
+    ],
+    [
+      "This",
+      2.615,
+      2.695
+    ],
+    [
+      "is",
+      2.775,
+      3.015
+    ],
+    [
+      "anti",
+      3.215,
+      3.415
+    ],
+    [
+      "innovation!",
+      3.495,
+      4.282
+    ]
+  ],
+  "trimmed_lead_s": 0.025
+}

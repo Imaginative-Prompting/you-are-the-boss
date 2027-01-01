@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Leaving the call. Smart move.",
+  "seconds": 2.257,
+  "words": [
+    [
+      "Leaving",
+      0.047,
+      0.287
+    ],
+    [
+      "the",
+      0.367,
+      0.407
+    ],
+    [
+      "call.",
+      0.447,
+      1.127
+    ],
+    [
+      "Smart",
+      1.407,
+      1.647
+    ],
+    [
+      "move.",
+      1.727,
+      2.257
+    ]
+  ],
+  "trimmed_lead_s": 0.193
+}

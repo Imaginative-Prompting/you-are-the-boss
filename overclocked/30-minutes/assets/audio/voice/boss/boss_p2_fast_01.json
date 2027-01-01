@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "Thermal limiters off. Overclocking.",
+  "seconds": 2.319,
+  "words": [
+    [
+      "Thermal",
+      0.059,
+      0.299
+    ],
+    [
+      "limiters",
+      0.379,
+      0.779
+    ],
+    [
+      "off.",
+      0.859,
+      1.419
+    ],
+    [
+      "Overclocking.",
+      1.579,
+      2.319
+    ]
+  ],
+  "trimmed_lead_s": 0.021
+}

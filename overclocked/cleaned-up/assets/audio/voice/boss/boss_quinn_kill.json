@@ -1,0 +1,33 @@
+{
+  "voice": "roger",
+  "text": "Audit complete. Findings: zero survivors.",
+  "seconds": 3.651,
+  "words": [
+    [
+      "Audit",
+      0.0,
+      0.294
+    ],
+    [
+      "complete.",
+      0.374,
+      1.134
+    ],
+    [
+      "Findings:",
+      1.414,
+      2.214
+    ],
+    [
+      "zero",
+      2.454,
+      2.774
+    ],
+    [
+      "survivors.",
+      2.854,
+      3.651
+    ]
+  ],
+  "trimmed_lead_s": 0.186
+}

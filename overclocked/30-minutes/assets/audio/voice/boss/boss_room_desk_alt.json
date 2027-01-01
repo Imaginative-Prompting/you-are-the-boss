@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Good. That triangular desk was last quarter anyway.",
+  "seconds": 4.172,
+  "words": [
+    [
+      "Good.",
+      0.859,
+      1.579
+    ],
+    [
+      "That",
+      1.699,
+      1.819
+    ],
+    [
+      "triangular",
+      1.899,
+      2.379
+    ],
+    [
+      "desk",
+      2.459,
+      2.699
+    ],
+    [
+      "was",
+      2.779,
+      2.859
+    ],
+    [
+      "last",
+      2.939,
+      3.179
+    ],
+    [
+      "quarter",
+      3.259,
+      3.499
+    ],
+    [
+      "anyway.",
+      3.579,
+      4.172
+    ]
+  ],
+  "trimmed_lead_s": 0.101
+}

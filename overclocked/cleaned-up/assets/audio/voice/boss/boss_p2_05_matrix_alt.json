@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Exponential compute, descending from the skylight!",
+  "seconds": 3.688,
+  "words": [
+    [
+      "Exponential",
+      0.084,
+      0.804
+    ],
+    [
+      "compute,",
+      0.884,
+      1.564
+    ],
+    [
+      "descending",
+      1.764,
+      2.404
+    ],
+    [
+      "from",
+      2.484,
+      2.644
+    ],
+    [
+      "the",
+      2.684,
+      2.724
+    ],
+    [
+      "skylight!",
+      2.884,
+      3.688
+    ]
+  ],
+  "trimmed_lead_s": 0.076
+}

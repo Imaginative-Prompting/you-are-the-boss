@@ -1,0 +1,28 @@
+{
+  "voice": "roger",
+  "text": "[grunts] Coolant pressure holding!",
+  "seconds": 2.351,
+  "words": [
+    [
+      "[grunts]",
+      0.175,
+      0.607
+    ],
+    [
+      "Coolant",
+      0.927,
+      1.327
+    ],
+    [
+      "pressure",
+      1.527,
+      1.727
+    ],
+    [
+      "holding!",
+      1.967,
+      2.351
+    ]
+  ],
+  "trimmed_lead_s": 0.033
+}

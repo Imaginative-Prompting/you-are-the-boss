@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Another tile goes dark. Look at that bandwidth.",
+  "seconds": 3.734,
+  "words": [
+    [
+      "Another",
+      0.233,
+      0.633
+    ],
+    [
+      "tile",
+      0.793,
+      1.113
+    ],
+    [
+      "goes",
+      1.193,
+      1.433
+    ],
+    [
+      "dark.",
+      1.513,
+      2.113
+    ],
+    [
+      "Look",
+      2.393,
+      2.553
+    ],
+    [
+      "at",
+      2.593,
+      2.633
+    ],
+    [
+      "that",
+      2.713,
+      2.953
+    ],
+    [
+      "bandwidth.",
+      3.113,
+      3.734
+    ]
+  ],
+  "trimmed_lead_s": 0.007
+}

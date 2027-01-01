@@ -1,0 +1,68 @@
+{
+  "voice": "roger",
+  "text": "Your severance is very important to us. Please stay on the line.",
+  "seconds": 4.073,
+  "words": [
+    [
+      "Your",
+      0.04,
+      0.2
+    ],
+    [
+      "severance",
+      0.28,
+      0.76
+    ],
+    [
+      "is",
+      0.84,
+      1.0
+    ],
+    [
+      "very",
+      1.16,
+      1.4
+    ],
+    [
+      "important",
+      1.48,
+      1.88
+    ],
+    [
+      "to",
+      1.96,
+      2.04
+    ],
+    [
+      "us.",
+      2.12,
+      2.56
+    ],
+    [
+      "Please",
+      2.76,
+      3.08
+    ],
+    [
+      "stay",
+      3.16,
+      3.32
+    ],
+    [
+      "on",
+      3.36,
+      3.4
+    ],
+    [
+      "the",
+      3.48,
+      3.52
+    ],
+    [
+      "line.",
+      3.56,
+      4.073
+    ]
+  ],
+  "trimmed_lead_s": 0.04
+}

@@ -1,0 +1,8 @@
+ABOUT THE SOUND FILES
+
+The sound files in this folder, and in the folders inside it, come with the game so you can play it.
+They are not under the MIT license. That one is for the code: do what you want with it.
+Please don't take the sound files out and use them for something else.
+
+Where they come from: the voices were made with ElevenLabs, the music and the sounds with OpenAI's sound tool.
+The agents cut and mixed some of the sounds, and some have parts in them that were made in code.

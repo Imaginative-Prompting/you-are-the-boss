@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Three hundred millimeters of pure margin!",
+  "seconds": 3.232,
+  "words": [
+    [
+      "Three",
+      0.136,
+      0.456
+    ],
+    [
+      "hundred",
+      0.536,
+      0.856
+    ],
+    [
+      "millimeters",
+      1.016,
+      1.576
+    ],
+    [
+      "of",
+      1.696,
+      1.816
+    ],
+    [
+      "pure",
+      1.896,
+      2.296
+    ],
+    [
+      "margin!",
+      2.536,
+      3.232
+    ]
+  ],
+  "trimmed_lead_s": 0.024
+}

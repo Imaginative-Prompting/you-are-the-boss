@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Relax, the kitchen was rendered in PrismVerse. Mostly.",
+  "seconds": 4.35,
+  "words": [
+    [
+      "Relax,",
+      0.076,
+      1.076
+    ],
+    [
+      "the",
+      1.196,
+      1.276
+    ],
+    [
+      "kitchen",
+      1.316,
+      1.596
+    ],
+    [
+      "was",
+      1.676,
+      1.836
+    ],
+    [
+      "rendered",
+      1.956,
+      2.156
+    ],
+    [
+      "in",
+      2.236,
+      2.316
+    ],
+    [
+      "PrismVerse.",
+      2.396,
+      3.476
+    ],
+    [
+      "Mostly.",
+      3.756,
+      4.35
+    ]
+  ],
+  "trimmed_lead_s": 0.084
+}

@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Rolled too early! Always wait for the launch window!",
+  "seconds": 3.64,
+  "words": [
+    [
+      "Rolled",
+      0.144,
+      0.464
+    ],
+    [
+      "too",
+      0.544,
+      0.704
+    ],
+    [
+      "early!",
+      0.864,
+      1.584
+    ],
+    [
+      "Always",
+      1.824,
+      2.304
+    ],
+    [
+      "wait",
+      2.384,
+      2.544
+    ],
+    [
+      "for",
+      2.584,
+      2.624
+    ],
+    [
+      "the",
+      2.704,
+      2.744
+    ],
+    [
+      "launch",
+      2.784,
+      3.024
+    ],
+    [
+      "window!",
+      3.104,
+      3.64
+    ]
+  ],
+  "trimmed_lead_s": 0.096
+}

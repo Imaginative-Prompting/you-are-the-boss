@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#111626">
+<title>Final Notice</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23111626' rx='4'/%3E%3Cpath d='M12 3 L17 12 L12 21 L7 12Z' fill='%23dba85c'/%3E%3C/svg%3E">
+<style>
+  html,body{background:#0b101c;color:#fff0cf;overflow:hidden;margin:0;width:100%;height:100%;font-family:system-ui,sans-serif;user-select:none;overscroll-behavior:none}
+  #game,#ui,#joining{position:fixed;inset:0;width:100%;height:100%}
+  #game{display:block;touch-action:none;outline:none}
+  #ui,#joining{pointer-events:none}
+  #joining{
+    display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;
+    background:radial-gradient(ellipse at center,#20223a,#101321 56%,#090d16);
+    z-index:2147483646;
+  }
+  #joining svg{width:clamp(82px,7vw,128px);color:#e6bf83;filter:drop-shadow(0 0 18px #eb90484d)}
+  #joining-title{font-family:Cinzel,serif;letter-spacing:.46em;text-indent:.46em;text-transform:uppercase;font-size:clamp(13px,1.1vw,20px);font-weight:500}
+  #joining-status{font:400 13px/1.5 system-ui,sans-serif;letter-spacing:.04em;color:#cccbd5;text-align:center}
+  #joining-track{width:clamp(140px,14vw,262px);height:1px;background:#e6bf8330}
+  #joining-bar{height:100%;background:#e6bf83;transform-origin:0 0;transform:scaleX(.08);transition:transform .26s ease-out}
+</style>
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}
+</script>
+<link rel="modulepreload" href="./vendor/three.core.min.js">
+<link rel="modulepreload" href="./vendor/three.module.js">
+<link rel="modulepreload" href="./boss/index.js">
+<link rel="modulepreload" href="./arena/index.js">
+<link rel="preload" as="image" crossorigin="anonymous" href="./arena/sundown.jpg">
+<link rel="preload" as="image" crossorigin="anonymous" href="./arena/marble.jpg">
+<link rel="stylesheet" href="./ui/base.css">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="./ui/fonts/cinzel-600.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="./ui/fonts/barlow-semi-condensed-500.woff2">
+</head>
+<body>
+<canvas id="game" aria-label="Final Notice"></canvas>
+<div id="ui"></div>
+<div id="joining" role="status">
+  <svg aria-hidden="true" viewBox="0 0 100 60" fill="url(#joining-gold)">
+    <defs><linearGradient id="joining-gold" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff5d6"/><stop offset=".58" stop-color="#edc689"/><stop offset="1" stop-color="#b48246"/>
+    </linearGradient></defs>
+    <path id="joining-wing" d="M0 0L39 9 33 20 10 14ZM10 18L34 24 38 36 20 30ZM20 35L40 41 45 55 30 48Z"/>
+    <use href="#joining-wing" transform="translate(100) scale(-1 1)"/>
+    <path d="M50 0L62 20 50 60 38 20Z"/>
+  </svg>
+  <div id="joining-title">Halcyon</div>
+  <div id="joining-track"><div id="joining-bar"></div></div>
+  <div id="joining-status">Joining the all-hands meeting…</div>
+  <noscript>Please turn on JavaScript to play.</noscript>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>

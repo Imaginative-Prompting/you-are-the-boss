@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Hank from Facilities? I will pay for the marble, relax.",
+  "seconds": 4.458,
+  "words": [
+    [
+      "Hank",
+      0.098,
+      0.418
+    ],
+    [
+      "from",
+      0.498,
+      0.658
+    ],
+    [
+      "Facilities?",
+      0.818,
+      1.698
+    ],
+    [
+      "I",
+      1.938,
+      2.098
+    ],
+    [
+      "will",
+      2.218,
+      2.338
+    ],
+    [
+      "pay",
+      2.458,
+      2.578
+    ],
+    [
+      "for",
+      2.658,
+      2.738
+    ],
+    [
+      "the",
+      2.818,
+      2.898
+    ],
+    [
+      "marble,",
+      3.018,
+      3.498
+    ],
+    [
+      "relax.",
+      3.618,
+      4.458
+    ]
+  ],
+  "trimmed_lead_s": 0.062
+}

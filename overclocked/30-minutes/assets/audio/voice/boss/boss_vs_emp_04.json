@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Oh, DevOps. Nobody needs to write code anymore, remember?",
+  "seconds": 4.172,
+  "words": [
+    [
+      "Oh,",
+      0.119,
+      0.519
+    ],
+    [
+      "DevOps.",
+      0.679,
+      1.559
+    ],
+    [
+      "Nobody",
+      1.719,
+      2.039
+    ],
+    [
+      "needs",
+      2.119,
+      2.279
+    ],
+    [
+      "to",
+      2.359,
+      2.399
+    ],
+    [
+      "write",
+      2.439,
+      2.679
+    ],
+    [
+      "code",
+      2.759,
+      2.999
+    ],
+    [
+      "anymore,",
+      3.079,
+      3.559
+    ],
+    [
+      "remember?",
+      3.639,
+      4.172
+    ]
+  ],
+  "trimmed_lead_s": 0.041
+}

@@ -1,0 +1,510 @@
+/* OVERCLOCKED: THE LAST ALL-HANDS — Soulslike Mind-Game Callouts, Practice AI-Mind X-Ray & Tactical Post-Mortem */
+
+#keynote-overlay-root {
+  position: absolute;
+  inset: 0;
+  z-index: 24;
+  pointer-events: none;
+  font-family: var(--font-ui, 'Inter', sans-serif);
+}
+
+/* ============================================================================
+   1. LEFT-MARGIN MIND-GAME CALLOUT STACK (Cleanly below @9 $VRDT + @7 Organizer bar!)
+   ============================================================================ */
+.kn-callout-zone {
+  position: absolute;
+  top: calc(var(--wl-top-inset, 36px) + 218px);
+  left: 20px;
+  width: 262px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  opacity: 0;
+  transform: translateX(-8px);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.kn-callout-zone.is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.kn-callout-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kn-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 5px;
+  background: rgba(9, 14, 12, 0.9);
+  border: 1px solid rgba(0, 240, 128, 0.34);
+  border-left: 3px solid var(--vs-emerald-bright, #00f080);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  animation: knCalloutIn 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kn-callout.tone-gold {
+  border-color: rgba(228, 184, 77, 0.58);
+  border-left-color: var(--vs-gold, #e4b84d);
+  background: linear-gradient(90deg, rgba(42, 31, 10, 0.92), rgba(11, 15, 13, 0.88));
+}
+
+.kn-callout.tone-amber {
+  border-color: rgba(245, 158, 11, 0.52);
+  border-left-color: var(--vs-amber, #f59e0b);
+}
+
+.kn-callout.tone-crimson {
+  border-color: rgba(224, 60, 60, 0.58);
+  border-left-color: var(--vs-crimson, #e03c3c);
+  background: linear-gradient(90deg, rgba(44, 12, 14, 0.92), rgba(12, 14, 16, 0.88));
+}
+
+@keyframes knCalloutIn {
+  from {
+    opacity: 0;
+    transform: translateX(-16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.kn-callout-body {
+  min-width: 0;
+}
+
+.kn-callout-title {
+  font-family: var(--font-brand, sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f3faf6;
+  line-height: 1.2;
+}
+
+.kn-callout.tone-gold .kn-callout-title { color: #fde68a; }
+.kn-callout.tone-crimson .kn-callout-title { color: #fca5a5; }
+.kn-callout.tone-amber .kn-callout-title { color: #fcd34d; }
+
+.kn-callout-sub {
+  font-size: 10.5px;
+  color: #a7b8b0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 1px;
+}
+
+.kn-callout-tag {
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 5px;
+  border-radius: 3px;
+  background: rgba(0, 240, 128, 0.14);
+  color: var(--vs-emerald-bright, #00f080);
+  flex-shrink: 0;
+}
+
+.kn-callout.tone-gold .kn-callout-tag {
+  background: rgba(228, 184, 77, 0.2);
+  color: #fde68a;
+}
+
+.kn-callout.tone-crimson .kn-callout-tag {
+  background: rgba(224, 60, 60, 0.22);
+  color: #fca5a5;
+}
+
+.kn-callout.tone-amber .kn-callout-tag {
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+}
+
+/* ============================================================================
+   2. MICRO KEYCAP HINT BAR (Cleanly tucked bottom-right beside WorkLink rail — ZERO bottom-left overlap!)
+   ============================================================================ */
+.kn-micro-bar {
+  position: absolute;
+  bottom: 18px;
+  right: calc(var(--wl-right-inset, 164px) + 18px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: rgba(8, 12, 11, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono, monospace);
+  font-size: 10px;
+  color: rgba(199, 209, 217, 0.84);
+  opacity: 0;
+  transition: opacity 220ms ease;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.kn-micro-bar.is-visible {
+  opacity: 1;
+}
+
+.kn-keycap {
+  display: inline-block;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f0f7f3;
+  font-weight: 700;
+  font-size: 9.5px;
+}
+
+.kn-flex-pill {
+  color: var(--vs-gold, #e4b84d);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  animation: knFlexBlink 0.65s ease-in-out infinite alternate;
+}
+
+@keyframes knFlexBlink {
+  from { opacity: 0.6; }
+  to { opacity: 1; }
+}
+
+/* ============================================================================
+   3. PRACTICE MODE AI-MIND & FRAME-DATA X-RAY ([F3] Toggle — Right-Side Clear Zone!)
+   ============================================================================ */
+.kn-xray-panel {
+  position: absolute;
+  top: calc(var(--wl-top-inset, 36px) + 124px);
+  right: calc(var(--wl-right-inset, 164px) + 18px);
+  width: 314px;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: rgba(8, 12, 11, 0.9);
+  border: 1px solid rgba(0, 240, 128, 0.34);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.56);
+  backdrop-filter: blur(9px);
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: auto;
+}
+
+.kn-xray-panel.is-open {
+  display: flex;
+  animation: knCalloutIn 180ms ease-out;
+}
+
+.kn-xray-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 5px;
+}
+
+.kn-xray-title {
+  font-family: var(--font-brand, sans-serif);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vs-emerald-bright, #00f080);
+}
+
+.kn-xray-fair {
+  font-family: var(--font-mono, monospace);
+  font-size: 9px;
+  font-weight: 600;
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+.kn-xray-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono, monospace);
+  font-size: 10.5px;
+  color: #cbd5d1;
+}
+
+.kn-xray-label {
+  color: #82968d;
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.kn-stage-pill {
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+}
+
+.kn-stage-pill.stage-WINDUP { background: rgba(245, 158, 11, 0.22); color: #fcd34d; }
+.kn-stage-pill.stage-HOLD-DELAY { background: rgba(228, 184, 77, 0.32); color: #fef08a; border: 1px solid rgba(228, 184, 77, 0.65); }
+.kn-stage-pill.stage-ACTIVE { background: rgba(0, 240, 128, 0.25); color: #6ee7b7; }
+.kn-stage-pill.stage-RECOVERY { background: rgba(224, 60, 60, 0.24); color: #fca5a5; }
+
+.kn-bar-track {
+  width: 100%;
+  height: 5px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.kn-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--vs-emerald, #76b900), var(--vs-emerald-bright, #00f080));
+  transition: width 55ms linear;
+}
+
+.kn-bar-fill.is-warn { background: linear-gradient(90deg, #f59e0b, #ef4444); }
+.kn-bar-fill.is-gold { background: linear-gradient(90deg, #d97706, #fde047); }
+.kn-bar-fill.is-cyan { background: linear-gradient(90deg, #0ea5e9, #67e8f9); }
+
+.kn-xray-scout {
+  margin-top: 2px;
+  padding: 5px 7px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.04);
+  border-left: 2px solid var(--vs-gold, #e4b84d);
+  font-size: 10px;
+  line-height: 1.35;
+  color: #d6e4dd;
+}
+
+.kn-xray-scout strong {
+  color: #fde68a;
+  font-family: var(--font-brand, sans-serif);
+  letter-spacing: 0.04em;
+}
+
+.kn-rollcatch-banner {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-family: var(--font-brand, sans-serif);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.04);
+  color: #849a90;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.kn-rollcatch-banner.is-hot {
+  background: rgba(228, 184, 77, 0.26);
+  color: #fef08a;
+  border-color: rgba(228, 184, 77, 0.85);
+  box-shadow: 0 0 14px rgba(228, 184, 77, 0.35);
+}
+
+.kn-rollcatch-banner.is-exhaust {
+  background: rgba(224, 60, 60, 0.25);
+  color: #fecaca;
+  border-color: rgba(224, 60, 60, 0.72);
+}
+
+/* ============================================================================
+   4. TACTICAL POST-MORTEM & CEO ARCHETYPE CARD (Defeat / Victory Bottom-Left)
+   ============================================================================ */
+.kn-postmortem {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  width: 368px;
+  z-index: 44;
+  padding: 13px 15px;
+  border-radius: 8px;
+  background: linear-gradient(155deg, rgba(10, 16, 13, 0.94), rgba(14, 17, 21, 0.92));
+  border: 1px solid rgba(0, 240, 128, 0.36);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  pointer-events: auto;
+  opacity: 0;
+  transform: translateY(16px);
+  visibility: hidden;
+  transition: opacity 320ms ease, transform 320ms cubic-bezier(0.16, 1, 0.3, 1), visibility 320ms ease;
+}
+
+.kn-postmortem.is-open {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+.kn-postmortem.is-defeat {
+  border-color: rgba(224, 60, 60, 0.48);
+}
+
+.kn-pm-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.kn-pm-kicker {
+  font-family: var(--font-mono, monospace);
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vs-emerald-bright, #00f080);
+}
+
+.kn-postmortem.is-defeat .kn-pm-kicker {
+  color: #fca5a5;
+}
+
+.kn-pm-archetype {
+  font-family: var(--font-soul, 'Cinzel', serif);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #f8faf9;
+  margin-top: 2px;
+}
+
+.kn-pm-tagline {
+  font-size: 11px;
+  color: #9bb0a6;
+  margin-top: 2px;
+}
+
+.kn-pm-close {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #cbd5e1;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.kn-pm-close:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.kn-pm-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.kn-pm-stat {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 5px;
+  padding: 5px 7px;
+  text-align: center;
+}
+
+.kn-pm-stat-val {
+  font-family: var(--font-mono, monospace);
+  font-size: 14px;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.kn-pm-stat-lbl {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #8ea39a;
+  margin-top: 1px;
+}
+
+.kn-pm-insight {
+  padding: 8px 10px;
+  border-radius: 5px;
+  background: rgba(0, 240, 128, 0.09);
+  border-left: 3px solid var(--vs-emerald-bright, #00f080);
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: #e4f2eb;
+}
+
+.kn-postmortem.is-defeat .kn-pm-insight {
+  background: rgba(245, 158, 11, 0.12);
+  border-left-color: var(--vs-amber, #f59e0b);
+  color: #fef3c7;
+}
+
+.kn-pm-insight strong {
+  display: block;
+  font-family: var(--font-brand, sans-serif);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+  color: var(--vs-gold, #e4b84d);
+}
+
+/* ============================================================================
+   5. FLOATING WORKLINK KEYNOTE TAUNT REACTIONS
+   ============================================================================ */
+.kn-float-stage {
+  position: absolute;
+  right: calc(var(--wl-right-inset, 164px) + 26px);
+  bottom: 160px;
+  width: 110px;
+  height: 220px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.kn-float-emoji {
+  position: absolute;
+  bottom: 0;
+  font-size: 26px;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+  animation: knEmojiRise 1.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes knEmojiRise {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.5);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(-28px) scale(1.15);
+  }
+  80% {
+    opacity: 0.92;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-195px) scale(0.9);
+  }
+}

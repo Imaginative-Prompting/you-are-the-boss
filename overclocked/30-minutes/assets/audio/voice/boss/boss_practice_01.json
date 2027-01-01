@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "Keynote rehearsal mode. No liability, zero damage.",
+  "seconds": 4.167,
+  "words": [
+    [
+      "Keynote",
+      0.049,
+      0.449
+    ],
+    [
+      "rehearsal",
+      0.529,
+      0.929
+    ],
+    [
+      "mode.",
+      1.009,
+      1.569
+    ],
+    [
+      "No",
+      1.809,
+      1.969
+    ],
+    [
+      "liability,",
+      2.049,
+      3.009
+    ],
+    [
+      "zero",
+      3.169,
+      3.409
+    ],
+    [
+      "damage.",
+      3.489,
+      4.167
+    ]
+  ],
+  "trimmed_lead_s": 0.111
+}

@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Muting the entire call. Much better.",
+  "seconds": 3.287,
+  "words": [
+    [
+      "Muting",
+      0.069,
+      0.469
+    ],
+    [
+      "the",
+      0.509,
+      0.549
+    ],
+    [
+      "entire",
+      0.629,
+      1.269
+    ],
+    [
+      "call.",
+      1.429,
+      2.149
+    ],
+    [
+      "Much",
+      2.469,
+      2.709
+    ],
+    [
+      "better.",
+      2.789,
+      3.287
+    ]
+  ],
+  "trimmed_lead_s": 0.171
+}

@@ -1,0 +1,23 @@
+{
+  "voice": "roger",
+  "text": "[grunts] Key-man risk!",
+  "seconds": 2.359,
+  "words": [
+    [
+      "[grunts]",
+      0.121,
+      0.561
+    ],
+    [
+      "Key-man",
+      1.041,
+      1.601
+    ],
+    [
+      "risk!",
+      1.761,
+      2.359
+    ]
+  ],
+  "trimmed_lead_s": 0.239
+}

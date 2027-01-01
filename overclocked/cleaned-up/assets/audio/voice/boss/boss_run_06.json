@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Who cut power to the executive elevator? Hank?!",
+  "seconds": 2.841,
+  "words": [
+    [
+      "Who",
+      0.002,
+      0.162
+    ],
+    [
+      "cut",
+      0.242,
+      0.402
+    ],
+    [
+      "power",
+      0.482,
+      0.722
+    ],
+    [
+      "to",
+      0.802,
+      0.882
+    ],
+    [
+      "the",
+      0.922,
+      0.962
+    ],
+    [
+      "executive",
+      1.122,
+      1.442
+    ],
+    [
+      "elevator?",
+      1.522,
+      2.202
+    ],
+    [
+      "Hank?!",
+      2.402,
+      2.841
+    ]
+  ],
+  "trimmed_lead_s": 0.078
+}

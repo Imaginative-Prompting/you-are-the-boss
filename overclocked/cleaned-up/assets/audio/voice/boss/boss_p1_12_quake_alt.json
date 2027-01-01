@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Every triangle in this building belongs to me!",
+  "seconds": 3.33,
+  "words": [
+    [
+      "Every",
+      0.068,
+      0.388
+    ],
+    [
+      "triangle",
+      0.468,
+      1.028
+    ],
+    [
+      "in",
+      1.108,
+      1.188
+    ],
+    [
+      "this",
+      1.268,
+      1.348
+    ],
+    [
+      "building",
+      1.508,
+      1.908
+    ],
+    [
+      "belongs",
+      1.988,
+      2.468
+    ],
+    [
+      "to",
+      2.548,
+      2.708
+    ],
+    [
+      "me!",
+      2.788,
+      3.33
+    ]
+  ],
+  "trimmed_lead_s": 0.092
+}

@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Careful! I have eleven more identical jackets in that vault!",
+  "seconds": 3.677,
+  "words": [
+    [
+      "Careful!",
+      0.051,
+      0.651
+    ],
+    [
+      "I",
+      0.851,
+      0.931
+    ],
+    [
+      "have",
+      1.011,
+      1.091
+    ],
+    [
+      "eleven",
+      1.171,
+      1.571
+    ],
+    [
+      "more",
+      1.651,
+      1.811
+    ],
+    [
+      "identical",
+      2.011,
+      2.451
+    ],
+    [
+      "jackets",
+      2.531,
+      2.851
+    ],
+    [
+      "in",
+      2.931,
+      3.011
+    ],
+    [
+      "that",
+      3.091,
+      3.171
+    ],
+    [
+      "vault!",
+      3.251,
+      3.677
+    ]
+  ],
+  "trimmed_lead_s": 0.029
+}

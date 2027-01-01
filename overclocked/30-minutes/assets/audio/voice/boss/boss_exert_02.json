@@ -1,0 +1,18 @@
+{
+  "voice": "roger",
+  "text": "Full allocation!",
+  "seconds": 1.755,
+  "words": [
+    [
+      "Full",
+      0.592,
+      0.832
+    ],
+    [
+      "allocation!",
+      0.912,
+      1.755
+    ]
+  ],
+  "trimmed_lead_s": 0.048
+}

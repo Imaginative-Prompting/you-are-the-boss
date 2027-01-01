@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OVERCLOCKED: THE LAST ALL-HANDS</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307090b'/%3E%3Cpolygon points='32,6 56,20 56,44 32,58 8,44 8,20' fill='none' stroke='%2300f080' stroke-width='4'/%3E%3Cpolygon points='32,16 47,42 17,42' fill='%2376b900'/%3E%3C/svg%3E"
+  />
+  <!-- Parallel critical font preloads (100% local offline woff2) -->
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/inter-latin-400-normal.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/inter-latin-600-normal.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/cinzel-latin-700-normal.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/jetbrains-mono-latin-500-normal.woff2" crossorigin />
+  <link rel="stylesheet" href="./styles/fonts.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./src/ui/worklink.css" />
+  <link rel="stylesheet" href="./src/ui/menus.css" />
+  <link rel="stylesheet" href="./src/ui/overlays.css" />
+  <link rel="stylesheet" href="./styles/keynote-overlay.css" />
+  <link rel="stylesheet" href="./styles/onboarding-coach.css" />
+  <link rel="stylesheet" href="./styles/organizer-bar.css" />
+  <link rel="stylesheet" href="./styles/photo-mode.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.min.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+  <!-- Break ESM network waterfall so Three.js & core engine fetch in parallel -->
+  <link rel="modulepreload" href="./vendor/three/three.core.min.js" />
+  <link rel="modulepreload" href="./vendor/three/three.module.min.js" />
+  <link rel="modulepreload" href="./src/contracts/index.js" />
+  <link rel="modulepreload" href="./src/core/renderer.js" />
+  <link rel="modulepreload" href="./src/core/camera.js" />
+  <link rel="modulepreload" href="./src/core/input.js" />
+  <link rel="modulepreload" href="./src/core/physics.js" />
+  <link rel="modulepreload" href="./src/core/runtime-guard.js" />
+</head>
+<body>
+  <div id="app" data-game="overclocked-the-last-all-hands">
+    <div id="viewport-layer">
+      <canvas id="game-canvas" width="1920" height="1080" aria-label="OVERCLOCKED: THE LAST ALL-HANDS 3D Arena"></canvas>
+    </div>
+
+    <div id="boss-hud-root" aria-label="Combat HUD"></div>
+    <div id="worklink-root" aria-label="WorkLink Meeting Interface"></div>
+    <div id="cinematic-letterbox" aria-label="Cinematic Framing"></div>
+    <div id="overlays-root" aria-label="Subtitles and Banners"></div>
+    <div id="menus-root" aria-label="Game Menus"></div>
+
+    <div id="boot-splash" role="status" aria-live="polite">
+      <svg class="boot-emblem" viewBox="0 0 64 64" aria-hidden="true">
+        <polygon points="32,4 58,19 58,45 32,60 6,45 6,19" fill="#0b1510" stroke="#00f080" stroke-width="2.5" />
+        <polygon points="32,14 48,43 16,43" fill="none" stroke="#76b900" stroke-width="2.5" />
+        <circle cx="32" cy="34" r="4" fill="#00f080" />
+      </svg>
+      <div class="boot-brand">VERDANT SILICON // WORKLINK</div>
+      <div class="boot-title">OVERCLOCKED</div>
+      <div class="boot-bar"><div class="boot-bar-fill" id="boot-bar-fill"></div></div>
+      <div class="boot-status" id="boot-status-text">Initializing Prism Penthouse…</div>
+    </div>
+  </div>
+
+  <script type="module">
+    import {
+      ensureFontsReady,
+      installRuntimeGuard,
+      probeWebGLRenderer,
+      AdaptivePerfGovernor,
+    } from './src/core/runtime-guard.js';
+    import { createPhotoMode } from './src/core/photo-mode.js';
+
+    const splash = document.getElementById('boot-splash');
+    const statusEl = document.getElementById('boot-status-text');
+    const barFill = document.getElementById('boot-bar-fill');
+
+    window.__hideBootSplash = () => {
+      if (splash) {
+        splash.classList.add('is-hidden');
+        splash.style.display = 'none';
+        splash.style.opacity = '0';
+        splash.style.visibility = 'hidden';
+        splash.style.pointerEvents = 'none';
+        splash.setAttribute('aria-hidden', 'true');
+      }
+    };
+    window.__setBootStatus = (msg) => {
+      if (statusEl) statusEl.textContent = String(msg);
+    };
+    window.__setBootProgress = (pct, msg) => {
+      if (barFill && Number.isFinite(pct)) {
+        barFill.style.animation = 'none';
+        barFill.style.width = `${Math.max(4, Math.min(100, pct))}%`;
+        barFill.style.transition = 'width 180ms ease-out';
+      }
+      if (msg !== undefined) window.__setBootStatus(msg);
+    };
+
+    const canvas = document.getElementById('game-canvas');
+    // Baseline browser ergonomics & WebGL context-loss resilience active from ms 0
+    window.__RUNTIME_GUARD__ = installRuntimeGuard({ canvas });
+
+    try {
+      window.__setBootProgress(20, 'Warming Prism-OS typography & WebGL2…');
+      const [mod] = await Promise.all([
+        import('./src/main.js'),
+        ensureFontsReady(550),
+      ]);
+      window.__setBootProgress(75, 'Connecting WorkLink All-Hands…');
+      let runtime = null;
+      if (typeof mod?.boot === 'function') {
+        runtime = await mod.boot();
+      }
+      runtime = runtime || window.__GAME__ || null;
+
+      // Wire Laptop Adaptive Performance Governor (capped at 1.0 DPR for crisp 1080p speed) + Photo Mode (F9)
+      if (runtime) {
+        const gl = runtime.gameRenderer?.renderer?.getContext?.() || null;
+        const probe = probeWebGLRenderer(gl);
+        const governor = new AdaptivePerfGovernor({
+          software: probe.software,
+          baseDpr: 1.0,
+        });
+        window.__PERF_GOVERNOR__ = governor;
+
+        const photoOpts = {
+          canvas,
+          cameraSystem: runtime.cameraSystem || null,
+          getFocusPoint: () => {
+            const b = runtime.sim?.boss;
+            return b ? { x: b.x || 0, y: (b.y || 0) + 1.4, z: b.z || 0 } : { x: 0, y: 1.4, z: 0 };
+          },
+          onBeforeCapture: () => {
+            if (runtime.gameRenderer && runtime.scene) {
+              runtime.gameRenderer.render(
+                runtime.scene,
+                runtime.cameraSystem || runtime.fallbackCamera,
+                null,
+                0,
+                { boss: runtime.sim?.boss, employee: runtime.sim?.employee, phase: runtime.sim?.boss?.phase || 1 }
+              );
+            }
+          },
+          getMeta: () => ({
+            phase: runtime.sim?.boss?.phase || 1,
+            employeeName: runtime.sim?.employee?.name || '',
+            employeeRole: runtime.sim?.employee?.role || '',
+            runCount: runtime.sim?.runCount || runtime.sim?.runConfig?.runNumber || 1,
+          }),
+        };
+
+        // Reuse singleton PhotoMode if ExtrasHub already created one (prevents double F9 listeners!)
+        const photoMode = window.__PHOTO_MODE__
+          ? (window.__PHOTO_MODE__.attach(photoOpts), window.__PHOTO_MODE__)
+          : createPhotoMode(photoOpts);
+        window.__PHOTO_MODE__ = photoMode;
+
+        // Zero-overhead freeze-frame intercept for Photo Mode (0ms when inactive)
+        if (runtime.sim && typeof runtime.sim.step === 'function' && !runtime.sim.__photoGuarded) {
+          const origStep = runtime.sim.step.bind(runtime.sim);
+          runtime.sim.__photoGuarded = true;
+          runtime.sim.step = function photoModeGuardedStep(...args) {
+            if (photoMode.isActive()) return undefined;
+            return origStep(...args);
+          };
+        }
+
+        // Lightweight rAF observer for Photo Mode free-cam & laptop DPR scaling
+        let lastObs = performance.now();
+        const observeFrame = (now) => {
+          requestAnimationFrame(observeFrame);
+          const dt = Math.min(0.1, Math.max(0.001, (now - lastObs) / 1000));
+          lastObs = now;
+          if (photoMode.isActive()) {
+            photoMode.update(dt);
+          } else if (!probe.software && governor.recordFrame(dt)) {
+            runtime.gameRenderer?.setPixelRatio?.(governor.recommendedDpr);
+          }
+        };
+        requestAnimationFrame(observeFrame);
+      }
+
+      window.__setBootProgress(100, 'Ready');
+      if (!window.__KEEP_BOOT_SPLASH__) {
+        window.__hideBootSplash();
+      }
+    } catch (err) {
+      console.error('[boot] Failed to start ./src/main.js:', err);
+      if (statusEl) {
+        statusEl.textContent = 'Boot error: ' + (err?.message || String(err));
+        statusEl.style.color = '#ff7b7b';
+      }
+    }
+  </script>
+</body>
+</html>

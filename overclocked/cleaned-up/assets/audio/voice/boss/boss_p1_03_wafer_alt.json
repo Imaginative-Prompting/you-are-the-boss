@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Three hundred millimeters of pure lithography!",
+  "seconds": 3.249,
+  "words": [
+    [
+      "Three",
+      0.136,
+      0.376
+    ],
+    [
+      "hundred",
+      0.456,
+      0.776
+    ],
+    [
+      "millimeters",
+      0.936,
+      1.496
+    ],
+    [
+      "of",
+      1.576,
+      1.736
+    ],
+    [
+      "pure",
+      1.816,
+      2.136
+    ],
+    [
+      "lithography!",
+      2.216,
+      3.249
+    ]
+  ],
+  "trimmed_lead_s": 0.024
+}

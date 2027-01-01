@@ -1,0 +1,23 @@
+{
+  "voice": "roger",
+  "text": "Speed of light!",
+  "seconds": 1.425,
+  "words": [
+    [
+      "Speed",
+      0.493,
+      0.529
+    ],
+    [
+      "of",
+      0.609,
+      0.689
+    ],
+    [
+      "light!",
+      0.849,
+      1.425
+    ]
+  ],
+  "trimmed_lead_s": 0.031
+}

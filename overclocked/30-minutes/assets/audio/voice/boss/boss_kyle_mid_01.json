@@ -1,0 +1,63 @@
+{
+  "voice": "roger",
+  "text": "Stop counting my recovery frames out loud! You are a contractor!",
+  "seconds": 4.441,
+  "words": [
+    [
+      "Stop",
+      0.397,
+      0.461
+    ],
+    [
+      "counting",
+      0.541,
+      0.861
+    ],
+    [
+      "my",
+      0.941,
+      1.021
+    ],
+    [
+      "recovery",
+      1.101,
+      1.501
+    ],
+    [
+      "frames",
+      1.581,
+      1.901
+    ],
+    [
+      "out",
+      1.981,
+      2.061
+    ],
+    [
+      "loud!",
+      2.141,
+      2.741
+    ],
+    [
+      "You",
+      2.941,
+      3.181
+    ],
+    [
+      "are",
+      3.261,
+      3.341
+    ],
+    [
+      "a",
+      3.421,
+      3.501
+    ],
+    [
+      "contractor!",
+      3.821,
+      4.441
+    ]
+  ],
+  "trimmed_lead_s": 0.019
+}

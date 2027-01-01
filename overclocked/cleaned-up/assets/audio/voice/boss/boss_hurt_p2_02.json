@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "A scratch on pure silicon? Impressive.",
+  "seconds": 3.419,
+  "words": [
+    [
+      "A",
+      0.006,
+      0.086
+    ],
+    [
+      "scratch",
+      0.246,
+      0.726
+    ],
+    [
+      "on",
+      0.846,
+      0.966
+    ],
+    [
+      "pure",
+      1.126,
+      1.286
+    ],
+    [
+      "silicon?",
+      1.446,
+      2.246
+    ],
+    [
+      "Impressive.",
+      2.486,
+      3.419
+    ]
+  ],
+  "trimmed_lead_s": 0.074
+}

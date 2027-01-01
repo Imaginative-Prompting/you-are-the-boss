@@ -1,0 +1,1244 @@
+/* ============================================================================
+   WORKLINK 1:1 DARK-MODE UI STYLESHEET
+   Owner: Session 75 (Lead @meeting)
+   Authentic enterprise video-call aesthetic — zero third-party names or logos.
+   ============================================================================ */
+
+:root {
+  /* Dynamic safe-zone insets updated by WorkLinkShell.setMode() */
+  --wl-top-inset: 0px;
+  --wl-right-inset: 0px;
+  --wl-bottom-inset: 0px;
+  --wl-left-inset: 0px;
+
+  /* Exact WorkLink Dark-Mode Surface & Accent Tokens */
+  --wl-bg-stage: #141414;
+  --wl-bg-surround: #2d2c2c;
+  --wl-bg-chrome: #1f1f1f;
+  --wl-bg-card: #292929;
+  --wl-bg-toast: #242424;
+  --wl-bg-hover: #383838;
+  --wl-bg-input: #292929;
+  --wl-bg-pill: #3f3f3f;
+  --wl-bg-defeated: #181818;
+
+  --wl-gutter: #292828;
+  --wl-border: #3b3b3b;
+  --wl-border-subtle: rgba(255, 255, 255, 0.08);
+
+  --wl-text-primary: #ffffff;
+  --wl-text-secondary: #d6d6d6;
+  --wl-text-muted: #9e9e9e;
+  --wl-text-offline: #767676;
+
+  --wl-accent: #7b83eb;
+  --wl-accent-strong: #5b5fc7;
+  --wl-accent-soft: rgba(123, 131, 235, 0.18);
+  --wl-hand-gold: #f2c811;
+  --wl-hand-ring: #e0b746;
+  --wl-leave-red: #c4314b;
+  --wl-leave-red-hover: #a7283e;
+  --wl-rec-red: #e03e52;
+  --wl-emerald: #4cff1a;
+  --wl-emerald-soft: rgba(76, 255, 26, 0.16);
+
+  --wl-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Root Container (Layer z:20) */
+#worklink-root.wl-shell {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  font-family: var(--wl-font);
+  color: var(--wl-text-primary);
+  pointer-events: none;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#worklink-root.wl-shell *,
+#worklink-root.wl-shell *::before,
+#worklink-root.wl-shell *::after {
+  box-sizing: border-box;
+}
+
+#worklink-root.wl-mode-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* ============================================================================
+   TOP CONTROL BAR (Exact Enterprise Video Call Chrome)
+   ============================================================================ */
+.wl-topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  background: var(--wl-bg-chrome);
+  border-bottom: 1px solid #2e2e2e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px 0 14px;
+  pointer-events: auto;
+  z-index: 24;
+  transition: height 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.wl-mode-combat .wl-topbar {
+  height: 36px;
+  background: rgba(25, 25, 25, 0.90);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(59, 59, 59, 0.72);
+  padding: 0 10px 0 12px;
+}
+
+/* Left cluster: WorkLink Emblem + Meeting Title + Shield + Timer */
+.wl-tb-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.wl-brand-mark {
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  background: linear-gradient(135deg, #6264a7 0%, #4b4f99 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.wl-mode-combat .wl-brand-mark {
+  width: 19px;
+  height: 19px;
+}
+
+.wl-meeting-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--wl-text-primary);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 340px;
+}
+
+.wl-mode-combat .wl-meeting-title {
+  font-size: 12px;
+  max-width: 280px;
+}
+
+.wl-tb-sep-dot {
+  width: 1px;
+  height: 16px;
+  background: var(--wl-border);
+  flex-shrink: 0;
+}
+
+.wl-status-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--wl-text-secondary);
+}
+
+.wl-shield-icon {
+  display: inline-flex;
+  align-items: center;
+  color: var(--wl-text-secondary);
+}
+
+.wl-rec-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(224, 62, 82, 0.14);
+  border: 1px solid rgba(224, 62, 82, 0.32);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #ff7b8a;
+}
+
+.wl-rec-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--wl-rec-red);
+  box-shadow: 0 0 6px var(--wl-rec-red);
+  animation: wl-pulse-rec 1.6s ease-in-out infinite;
+}
+
+@keyframes wl-pulse-rec {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.42; transform: scale(0.85); }
+}
+
+.wl-timer {
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--wl-text-secondary);
+  min-width: 38px;
+}
+
+/* Right cluster: Exact Enterprise Control Buttons */
+.wl-tb-right {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.wl-tb-btn {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  height: 40px;
+  min-width: 42px;
+  padding: 3px 7px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--wl-text-secondary);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.wl-tb-btn:hover {
+  background: var(--wl-bg-hover);
+  color: var(--wl-text-primary);
+}
+
+.wl-tb-btn[data-active="true"] {
+  color: var(--wl-accent);
+  background: rgba(123, 131, 235, 0.14);
+}
+
+.wl-tb-btn[data-active="true"]::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 8px;
+  right: 8px;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--wl-accent);
+}
+
+.wl-tb-btn[data-hand-active="true"] {
+  color: var(--wl-hand-gold);
+  background: rgba(242, 200, 17, 0.14);
+}
+
+.wl-tb-btn .wl-tb-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 18px;
+}
+
+.wl-tb-btn .wl-tb-icon svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.wl-tb-btn .wl-tb-label {
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 11px;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.wl-tb-chevron {
+  width: 10px;
+  height: 10px;
+  margin-left: 2px;
+  opacity: 0.72;
+}
+
+/* Compact inline buttons in combat mode (36px height) */
+.wl-mode-combat .wl-tb-btn {
+  flex-direction: row;
+  height: 28px;
+  min-width: auto;
+  padding: 0 7px;
+  gap: 5px;
+}
+
+.wl-mode-combat .wl-tb-btn .wl-tb-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.wl-mode-combat .wl-tb-btn .wl-tb-label {
+  font-size: 11px;
+}
+
+/* Hide low-priority filler buttons in slim combat mode to keep bar ultra-clean */
+.wl-mode-combat .wl-tb-full-only {
+  display: none;
+}
+
+/* Superscript / Pill Badges on People & Chat */
+.wl-count-sup {
+  position: absolute;
+  top: -4px;
+  right: -9px;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--wl-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.wl-mode-combat .wl-count-sup {
+  position: static;
+  margin-left: 2px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: #363636;
+  font-size: 10px;
+  color: var(--wl-text-primary);
+}
+
+.wl-unread-badge {
+  position: absolute;
+  top: -4px;
+  right: -7px;
+  min-width: 14px;
+  height: 14px;
+  padding: 0 3px;
+  border-radius: 999px;
+  background: var(--wl-accent-strong);
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 14px;
+  text-align: center;
+  box-shadow: 0 0 0 1.5px var(--wl-bg-chrome);
+}
+
+.wl-unread-badge[data-count="0"] {
+  display: none;
+}
+
+.wl-mode-combat .wl-unread-badge {
+  top: -1px;
+  right: -5px;
+  min-width: 13px;
+  height: 13px;
+  line-height: 13px;
+  font-size: 8.5px;
+}
+
+.wl-tb-divider {
+  width: 1px;
+  height: 24px;
+  background: var(--wl-border);
+  margin: 0 5px;
+  flex-shrink: 0;
+}
+
+.wl-mode-combat .wl-tb-divider {
+  height: 18px;
+  margin: 0 4px;
+}
+
+/* Share active pill */
+.wl-tb-btn-share[data-sharing="true"] .wl-tb-icon {
+  color: var(--wl-accent);
+}
+
+/* Exact Crimson Leave Split-Button */
+.wl-leave-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+}
+
+.wl-leave-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  background: var(--wl-leave-red);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  overflow: hidden;
+  transition: background-color 0.12s ease, transform 0.1s ease;
+}
+
+.wl-leave-btn:hover {
+  background: var(--wl-leave-red-hover);
+}
+
+.wl-leave-btn:active {
+  transform: scale(0.97);
+}
+
+.wl-leave-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 9px;
+  height: 100%;
+}
+
+.wl-leave-split {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 100%;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.wl-leave-sublabel {
+  display: none;
+}
+
+.wl-mode-full .wl-leave-wrap,
+.wl-mode-opening .wl-leave-wrap,
+.wl-mode-takeover .wl-leave-wrap,
+.wl-mode-victory-alone .wl-leave-wrap {
+  height: 40px;
+  gap: 1px;
+}
+
+.wl-mode-full .wl-leave-btn,
+.wl-mode-opening .wl-leave-btn,
+.wl-mode-takeover .wl-leave-btn,
+.wl-mode-victory-alone .wl-leave-btn {
+  height: 24px;
+}
+
+.wl-mode-full .wl-leave-main .wl-leave-inline-text,
+.wl-mode-opening .wl-leave-main .wl-leave-inline-text,
+.wl-mode-takeover .wl-leave-main .wl-leave-inline-text,
+.wl-mode-victory-alone .wl-leave-main .wl-leave-inline-text {
+  display: none;
+}
+
+.wl-mode-full .wl-leave-sublabel,
+.wl-mode-opening .wl-leave-sublabel,
+.wl-mode-takeover .wl-leave-sublabel,
+.wl-mode-victory-alone .wl-leave-sublabel {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--wl-text-secondary);
+  line-height: 11px;
+}
+
+/* ============================================================================
+   FULL-CALL MODE LAYOUT (Opening / Defeat Chair-Takeover / Victory Alone)
+   ============================================================================ */
+.wl-workspace {
+  position: fixed;
+  top: 48px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  pointer-events: none;
+  transition: top 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wl-mode-combat .wl-workspace {
+  top: 36px;
+}
+
+/* Main Stage Column (transparent cutout over live 3D camera) */
+.wl-stage-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  pointer-events: none;
+}
+
+/* Top Participant Gallery Strip (Full-Call / Opening / Takeover) */
+.wl-top-gallery {
+  display: none;
+  height: 150px;
+  background: rgba(20, 20, 20, 0.94);
+  border-bottom: 1px solid var(--wl-gutter);
+  padding: 8px 12px 6px;
+  pointer-events: auto;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.wl-mode-full .wl-top-gallery,
+.wl-mode-opening .wl-top-gallery,
+.wl-mode-takeover .wl-top-gallery {
+  display: flex;
+  align-items: stretch;
+}
+
+.wl-mode-victory-alone .wl-top-gallery {
+  display: none;
+}
+
+/* Center Transparent Live Stage Frame */
+.wl-stage-viewport {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+  pointer-events: none;
+}
+
+/* Subtle matte frame border in Full-Call so 3D camera looks framed inside app */
+.wl-mode-full .wl-stage-viewport,
+.wl-mode-opening .wl-stage-viewport,
+.wl-mode-takeover .wl-stage-viewport,
+.wl-mode-victory-alone .wl-stage-viewport {
+  box-shadow: inset 0 0 0 8px var(--wl-bg-stage);
+}
+
+.wl-stage-inner-border {
+  display: none;
+  position: absolute;
+  inset: 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  pointer-events: none;
+}
+
+.wl-mode-full .wl-stage-inner-border,
+.wl-mode-opening .wl-stage-inner-border,
+.wl-mode-takeover .wl-stage-inner-border,
+.wl-mode-victory-alone .wl-stage-inner-border {
+  display: block;
+}
+
+/* Floating "Transcription has started" dark toast (Exact match to ref #3) */
+.wl-transcription-toast {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
+  opacity: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 470px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--wl-bg-toast);
+  border: 1px solid var(--wl-border-subtle);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.48);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  z-index: 25;
+}
+
+.wl-transcription-toast[data-visible="true"] {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+
+.wl-transcription-toast-icon {
+  color: var(--wl-text-secondary);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.wl-transcription-toast-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--wl-text-primary);
+  margin-bottom: 3px;
+}
+
+.wl-transcription-toast-body {
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--wl-text-secondary);
+}
+
+.wl-transcription-close {
+  background: transparent;
+  border: none;
+  color: var(--wl-text-muted);
+  cursor: pointer;
+  padding: 2px;
+  margin-left: 6px;
+  line-height: 1;
+  font-size: 14px;
+}
+
+.wl-transcription-close:hover {
+  color: var(--wl-text-primary);
+}
+
+/* Bottom-left Presenter Name Pill in Full-Call (Matches ref #3 exact rgba) */
+.wl-presenter-pill {
+  display: none;
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgba(30, 30, 30, 0.78);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.wl-mode-full .wl-presenter-pill,
+.wl-mode-opening .wl-presenter-pill,
+.wl-mode-takeover .wl-presenter-pill,
+.wl-mode-victory-alone .wl-presenter-pill {
+  display: inline-flex;
+}
+
+.wl-presenter-speaking-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--wl-accent);
+  box-shadow: 0 0 6px var(--wl-accent);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wl-presenter-speaking-dot[data-speaking="true"] {
+  background: var(--wl-emerald);
+  box-shadow: 0 0 10px var(--wl-emerald);
+  transform: scale(1.22);
+}
+
+.wl-tb-btn[data-speaking="true"] .wl-tb-icon {
+  color: var(--wl-accent);
+  filter: drop-shadow(0 0 5px rgba(123, 131, 235, 0.7));
+}
+
+/* Interactive Reaction Picker Popover */
+.wl-react-anchor {
+  position: relative;
+  display: inline-flex;
+}
+
+.wl-react-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: #242424;
+  border: 1px solid #3f3f3f;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transform: translateY(-4px) scale(0.96);
+  pointer-events: none;
+  transition: opacity 0.14s ease, transform 0.14s ease;
+  z-index: 30;
+}
+
+.wl-react-popover[data-open="true"] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.wl-react-pick {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 17px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.wl-react-pick:hover {
+  background: #383838;
+  transform: scale(1.2);
+}
+
+/* Lobby / Join / Organizer Transfer Dark Notification Pill */
+.wl-lobby-toast {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-8px);
+  opacity: 0;
+  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 6px;
+  background: rgba(36, 36, 36, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.48);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--wl-text-primary);
+  transition: opacity 0.22s ease, transform 0.22s ease, top 0.22s ease;
+  z-index: 25;
+}
+
+.wl-stage-viewport[data-trans-open="true"] .wl-lobby-toast {
+  top: 96px;
+}
+
+.wl-lobby-toast[data-visible="true"] {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.wl-lobby-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--wl-accent);
+  box-shadow: 0 0 6px var(--wl-accent);
+}
+
+.wl-presenter-role {
+  color: var(--wl-text-muted);
+  font-weight: 400;
+}
+
+/* ============================================================================
+   VICTORY ALONE STAGE OVERLAY ("You're the only one here.")
+   ============================================================================ */
+.wl-solo-stage {
+  display: none;
+  position: absolute;
+  inset: 8px;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 136px;
+  pointer-events: none;
+  z-index: 23;
+}
+
+.wl-mode-victory-alone .wl-solo-stage {
+  display: flex;
+}
+
+.wl-solo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 26px 38px;
+  border-radius: 10px;
+  background: rgba(20, 20, 20, 0.76);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.6);
+  max-width: 460px;
+  animation: wl-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes wl-fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.wl-solo-avatar-ring {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #292929;
+  border: 2px solid #3f3f3f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--wl-text-muted);
+  margin-bottom: 4px;
+}
+
+.wl-solo-headline {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--wl-text-primary);
+  letter-spacing: -0.015em;
+}
+
+.wl-solo-sub {
+  font-size: 13px;
+  color: var(--wl-text-muted);
+}
+
+.wl-solo-deadpan-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.wl-solo-ghost-pill {
+  padding: 5px 12px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 11.5px;
+  color: var(--wl-text-secondary);
+}
+
+/* ============================================================================
+   COMBAT COMPACT RIGHT PARTICIPANT RAIL (164px wide — 88.4% Clear Combat!)
+   ============================================================================ */
+.wl-combat-rail {
+  display: none;
+  width: 164px;
+  flex-shrink: 0;
+  background: rgba(20, 20, 20, 0.80);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-left: 1px solid rgba(59, 59, 59, 0.72);
+  flex-direction: column;
+  padding: 6px;
+  gap: 6px;
+  pointer-events: auto;
+  overflow: hidden;
+}
+
+.wl-mode-combat .wl-combat-rail {
+  display: flex;
+}
+
+/* Optional 16:9 Live Broadcast Mini-Jumbotron PIP inside Right Rail */
+.wl-pip-box {
+  position: relative;
+  width: 152px;
+  height: 86px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #0d1014;
+  border: 1px solid #3b3b3b;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.wl-pip-box[data-visible="false"] {
+  display: none;
+}
+
+#worklink-stage-canvas.wl-stage-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.wl-pip-live-badge {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(20, 20, 20, 0.78);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+}
+
+.wl-pip-live-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--wl-rec-red);
+}
+
+.wl-pip-name {
+  position: absolute;
+  left: 5px;
+  bottom: 4px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(30, 30, 30, 0.78);
+  font-size: 9px;
+  font-weight: 500;
+  color: #ffffff;
+  max-width: calc(100% - 10px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Tiles mount inside Rail or Top Gallery */
+.wl-tiles-mount {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.wl-mode-full .wl-tiles-mount,
+.wl-mode-opening .wl-tiles-mount,
+.wl-mode-takeover .wl-tiles-mount {
+  flex-direction: row;
+  align-items: stretch;
+  gap: 6px;
+}
+
+/* Rail Footer Headcount Summary */
+.wl-rail-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 2px;
+  border-top: 1px solid rgba(59, 59, 59, 0.65);
+  font-size: 10px;
+  color: var(--wl-text-muted);
+  flex-shrink: 0;
+}
+
+.wl-rail-alive-pill {
+  color: var(--wl-text-secondary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.wl-rail-hint {
+  font-size: 9.5px;
+  color: var(--wl-text-muted);
+}
+
+/* ============================================================================
+   RIGHT SIDE DRAWER (Meeting Chat / Live Transcript — Ref #3 & #4)
+   ============================================================================ */
+.wl-chat-drawer {
+  display: none;
+  width: 340px;
+  flex-shrink: 0;
+  background: var(--wl-bg-chrome);
+  border-left: 1px solid var(--wl-border);
+  flex-direction: column;
+  pointer-events: auto;
+  overflow: hidden;
+}
+
+/* Expanded by default in Full-Call modes */
+.wl-mode-full .wl-chat-drawer,
+.wl-mode-opening .wl-chat-drawer,
+.wl-mode-takeover .wl-chat-drawer,
+.wl-mode-victory-alone .wl-chat-drawer {
+  display: flex;
+}
+
+/* In combat mode, drawer only appears if explicitly toggled open */
+.wl-mode-combat[data-chat-open="true"] .wl-chat-drawer {
+  display: flex;
+  width: 316px;
+  background: rgba(31, 31, 31, 0.94);
+  backdrop-filter: blur(10px);
+}
+
+.wl-chat-panel-mount {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Built-in Fallback Chat Chrome (auto-replaced when @77 mounts) */
+.wl-fallback-chat-hdr {
+  height: 46px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #2e2e2e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.wl-fallback-chat-log {
+  flex: 1;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+}
+
+.wl-fallback-msg {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.wl-fallback-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #383b66;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wl-fallback-meta {
+  display: flex;
+  gap: 6px;
+  align-items: baseline;
+  margin-bottom: 2px;
+}
+
+.wl-fallback-name {
+  font-weight: 600;
+  color: var(--wl-text-secondary);
+}
+
+.wl-fallback-time {
+  font-size: 10.5px;
+  color: var(--wl-text-muted);
+}
+
+.wl-fallback-body {
+  color: var(--wl-text-primary);
+}
+
+.wl-fallback-body[data-kind="learning"] {
+  color: #f6d56b;
+}
+
+.wl-fallback-composer {
+  padding: 10px 12px 12px;
+  border-top: 1px solid #2e2e2e;
+}
+
+.wl-fallback-input-box {
+  border-radius: 6px;
+  border: 1px solid var(--wl-border);
+  background: var(--wl-bg-input);
+  padding: 8px 10px;
+  font-size: 12px;
+  color: var(--wl-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Built-in Fallback Tile Cards (auto-replaced when @76 mounts) */
+.wl-fallback-tiles {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  height: 100%;
+}
+
+.wl-mode-combat .wl-fallback-tiles {
+  grid-template-columns: 1fr;
+  grid-auto-rows: 62px;
+  align-content: start;
+}
+
+.wl-mode-full .wl-fallback-tiles,
+.wl-mode-opening .wl-fallback-tiles,
+.wl-mode-takeover .wl-fallback-tiles {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+.wl-fallback-tile {
+  position: relative;
+  border-radius: 6px;
+  background: #25262b;
+  border: 1.5px solid #35363c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.wl-fallback-tile[data-state="fighting"] {
+  border-color: var(--wl-emerald);
+  box-shadow: 0 0 10px rgba(76, 255, 26, 0.25);
+}
+
+.wl-fallback-tile[data-state="defeated"] {
+  background: var(--wl-bg-defeated);
+  border-color: #262626;
+  opacity: 0.65;
+}
+
+.wl-fallback-tile-initials {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #3b3f66;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wl-fallback-tile[data-state="defeated"] .wl-fallback-tile-initials {
+  background: #383838;
+  color: var(--wl-text-offline);
+}
+
+.wl-fallback-tile-pill {
+  position: absolute;
+  left: 5px;
+  bottom: 4px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(30, 30, 30, 0.78);
+  font-size: 10px;
+  color: #ffffff;
+  max-width: calc(100% - 10px);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ============================================================================
+   EPHEMERAL COMBAT CHAT / AI-LEARNING TOASTS (Mounted by @77)
+   Positioned cleanly left of Right Rail & above @24 bottom-right feed!
+   ============================================================================ */
+.wl-toast-mount {
+  position: fixed;
+  right: 176px;
+  bottom: 92px;
+  width: 344px;
+  max-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 22;
+  transition: right 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wl-mode-combat[data-chat-open="true"] .wl-toast-mount {
+  right: 492px;
+}
+
+.wl-mode-full .wl-toast-mount,
+.wl-mode-opening .wl-toast-mount,
+.wl-mode-takeover .wl-toast-mount,
+.wl-mode-victory-alone .wl-toast-mount,
+.wl-mode-hidden .wl-toast-mount {
+  display: none;
+}
+
+/* ============================================================================
+   FLOATING WORKLINK EMOJI REACTIONS LAYER
+   ============================================================================ */
+.wl-reactions-layer {
+  position: fixed;
+  right: 184px;
+  bottom: 130px;
+  width: 140px;
+  height: 260px;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 26;
+}
+
+.wl-mode-full .wl-reactions-layer,
+.wl-mode-opening .wl-reactions-layer,
+.wl-mode-takeover .wl-reactions-layer,
+.wl-mode-victory-alone .wl-reactions-layer {
+  right: 364px;
+  bottom: 40px;
+}
+
+.wl-reaction-float {
+  position: absolute;
+  bottom: 0;
+  font-size: 24px;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.5));
+  animation: wl-float-up 2.1s cubic-bezier(0.18, 0.89, 0.32, 1) forwards;
+}
+
+@keyframes wl-float-up {
+  0% { opacity: 0; transform: translate(0, 10px) scale(0.5); }
+  14% { opacity: 1; transform: translate(var(--wl-dx, 0px), -26px) scale(1.12); }
+  75% { opacity: 0.95; transform: translate(calc(var(--wl-dx, 0px) * 1.4), -170px) scale(1); }
+  100% { opacity: 0; transform: translate(calc(var(--wl-dx, 0px) * 1.8), -235px) scale(0.82); }
+}
+
+/* ============================================================================
+   PHASE 2 OVERCLOCK SURGE / SIGNAL GLITCH EFFECT ON CHROME
+   ============================================================================ */
+#worklink-root.wl-phase2-active .wl-topbar {
+  border-bottom-color: rgba(76, 255, 26, 0.48);
+}
+
+#worklink-root.wl-phase2-active .wl-combat-rail {
+  border-left-color: rgba(76, 255, 26, 0.35);
+}
+
+#worklink-root.wl-phase2-surge .wl-topbar,
+#worklink-root.wl-phase2-surge .wl-combat-rail {
+  animation: wl-overclock-glitch 0.55s steps(2, end) 2;
+}
+
+@keyframes wl-overclock-glitch {
+  0% { filter: none; }
+  25% { filter: drop-shadow(0 0 8px rgba(76, 255, 26, 0.7)) hue-rotate(-25deg); }
+  50% { filter: brightness(1.35) contrast(1.25); }
+  75% { filter: drop-shadow(0 0 12px rgba(76, 255, 26, 0.85)); }
+  100% { filter: none; }
+}

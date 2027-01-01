@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Next direct report. Step right up.",
+  "seconds": 2.207,
+  "words": [
+    [
+      "Next",
+      0.071,
+      0.231
+    ],
+    [
+      "direct",
+      0.311,
+      0.551
+    ],
+    [
+      "report.",
+      0.631,
+      1.191
+    ],
+    [
+      "Step",
+      1.351,
+      1.591
+    ],
+    [
+      "right",
+      1.671,
+      1.831
+    ],
+    [
+      "up.",
+      1.911,
+      2.207
+    ]
+  ],
+  "trimmed_lead_s": 0.089
+}

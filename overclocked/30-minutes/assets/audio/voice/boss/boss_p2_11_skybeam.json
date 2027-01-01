@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Ten trillion valuation! Look up at the green candle!",
+  "seconds": 3.928,
+  "words": [
+    [
+      "Ten",
+      0.097,
+      0.337
+    ],
+    [
+      "trillion",
+      0.497,
+      1.137
+    ],
+    [
+      "valuation!",
+      1.217,
+      2.177
+    ],
+    [
+      "Look",
+      2.417,
+      2.577
+    ],
+    [
+      "up",
+      2.617,
+      2.657
+    ],
+    [
+      "at",
+      2.737,
+      2.817
+    ],
+    [
+      "the",
+      2.857,
+      2.897
+    ],
+    [
+      "green",
+      2.977,
+      3.217
+    ],
+    [
+      "candle!",
+      3.297,
+      3.928
+    ]
+  ],
+  "trimmed_lead_s": 0.063
+}

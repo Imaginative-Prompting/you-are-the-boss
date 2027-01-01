@@ -1,0 +1,23 @@
+{
+  "name": "overclocked-the-last-all-hands",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OVERCLOCKED: THE LAST ALL-HANDS — Triple-A Reverse-Soulslike Browser Boss Fight",
+  "scripts": {
+    "serve": "node notes/infra/serve.mjs",
+    "check:offline": "node notes/infra/check-offline.mjs",
+    "check:imports": "node notes/infra/check-imports.mjs && node notes/infra/verify-runtime-esm.mjs",
+    "check:ship": "node notes/qa/ship-audit.mjs",
+    "check:all": "node notes/infra/check-offline.mjs && node notes/infra/check-imports.mjs && node notes/qa/ship-audit.mjs"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@fontsource/cinzel": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/space-grotesk": "^5.2.5"
+  }
+}

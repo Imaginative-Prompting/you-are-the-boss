@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Closed. Cannot reproduce. Enjoy the lobby, Box Head.",
+  "seconds": 4.265,
+  "words": [
+    [
+      "Closed.",
+      0.0,
+      0.64
+    ],
+    [
+      "Cannot",
+      1.04,
+      1.36
+    ],
+    [
+      "reproduce.",
+      1.44,
+      2.36
+    ],
+    [
+      "Enjoy",
+      2.56,
+      2.88
+    ],
+    [
+      "the",
+      2.92,
+      2.96
+    ],
+    [
+      "lobby,",
+      3.04,
+      3.52
+    ],
+    [
+      "Box",
+      3.68,
+      3.84
+    ],
+    [
+      "Head.",
+      3.96,
+      4.265
+    ]
+  ],
+  "trimmed_lead_s": 0.08
+}

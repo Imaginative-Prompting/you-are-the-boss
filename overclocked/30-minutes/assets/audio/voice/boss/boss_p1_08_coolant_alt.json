@@ -1,0 +1,48 @@
+{
+  "voice": "roger",
+  "text": "Direct to chip liquid cooling. Mind the floor.",
+  "seconds": 3.134,
+  "words": [
+    [
+      "Direct",
+      0.079,
+      0.399
+    ],
+    [
+      "to",
+      0.479,
+      0.559
+    ],
+    [
+      "chip",
+      0.639,
+      0.879
+    ],
+    [
+      "liquid",
+      0.959,
+      1.279
+    ],
+    [
+      "cooling.",
+      1.359,
+      2.039
+    ],
+    [
+      "Mind",
+      2.319,
+      2.479
+    ],
+    [
+      "the",
+      2.519,
+      2.559
+    ],
+    [
+      "floor.",
+      2.639,
+      3.134
+    ]
+  ],
+  "trimmed_lead_s": 0.161
+}

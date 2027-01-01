@@ -1,0 +1,43 @@
+{
+  "voice": "roger",
+  "text": "[grunts] Thermal throttle! Give me one second!",
+  "seconds": 3.348,
+  "words": [
+    [
+      "[grunts]",
+      0.272,
+      0.432
+    ],
+    [
+      "Thermal",
+      0.832,
+      1.152
+    ],
+    [
+      "throttle!",
+      1.232,
+      1.872
+    ],
+    [
+      "Give",
+      2.112,
+      2.192
+    ],
+    [
+      "me",
+      2.312,
+      2.432
+    ],
+    [
+      "one",
+      2.512,
+      2.672
+    ],
+    [
+      "second!",
+      2.832,
+      3.348
+    ]
+  ],
+  "trimmed_lead_s": 0.048
+}

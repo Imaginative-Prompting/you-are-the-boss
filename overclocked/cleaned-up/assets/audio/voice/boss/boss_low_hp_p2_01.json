@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Impossible! My yield rate is dropping!",
+  "seconds": 2.802,
+  "words": [
+    [
+      "Impossible!",
+      0.023,
+      1.143
+    ],
+    [
+      "My",
+      1.223,
+      1.383
+    ],
+    [
+      "yield",
+      1.463,
+      1.703
+    ],
+    [
+      "rate",
+      1.783,
+      1.863
+    ],
+    [
+      "is",
+      1.943,
+      2.103
+    ],
+    [
+      "dropping!",
+      2.183,
+      2.802
+    ]
+  ],
+  "trimmed_lead_s": 0.057
+}

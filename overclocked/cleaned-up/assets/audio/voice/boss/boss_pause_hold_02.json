@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "You are currently number one in the offboarding queue.",
+  "seconds": 3.066,
+  "words": [
+    [
+      "You",
+      0.09,
+      0.17
+    ],
+    [
+      "are",
+      0.29,
+      0.41
+    ],
+    [
+      "currently",
+      0.65,
+      0.89
+    ],
+    [
+      "number",
+      1.05,
+      1.29
+    ],
+    [
+      "one",
+      1.45,
+      1.69
+    ],
+    [
+      "in",
+      1.73,
+      1.77
+    ],
+    [
+      "the",
+      1.85,
+      1.93
+    ],
+    [
+      "offboarding",
+      2.01,
+      2.57
+    ],
+    [
+      "queue.",
+      2.65,
+      3.066
+    ]
+  ],
+  "trimmed_lead_s": 0.07
+}

@@ -1,0 +1,53 @@
+{
+  "voice": "roger",
+  "text": "Security? Your badge was supposed to turn off downstairs.",
+  "seconds": 3.577,
+  "words": [
+    [
+      "Security?",
+      0.067,
+      0.787
+    ],
+    [
+      "Your",
+      1.027,
+      1.187
+    ],
+    [
+      "badge",
+      1.267,
+      1.507
+    ],
+    [
+      "was",
+      1.587,
+      1.667
+    ],
+    [
+      "supposed",
+      1.747,
+      1.987
+    ],
+    [
+      "to",
+      2.067,
+      2.147
+    ],
+    [
+      "turn",
+      2.267,
+      2.387
+    ],
+    [
+      "off",
+      2.467,
+      2.627
+    ],
+    [
+      "downstairs.",
+      2.787,
+      3.577
+    ]
+  ],
+  "trimmed_lead_s": 0.093
+}

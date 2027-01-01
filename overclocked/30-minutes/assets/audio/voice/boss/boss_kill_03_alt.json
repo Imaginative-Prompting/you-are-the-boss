@@ -1,0 +1,58 @@
+{
+  "voice": "roger",
+  "text": "Black is the absence of choice. So is your severance.",
+  "seconds": 4.059,
+  "words": [
+    [
+      "Black",
+      0.447,
+      0.543
+    ],
+    [
+      "is",
+      0.703,
+      0.783
+    ],
+    [
+      "the",
+      0.863,
+      1.023
+    ],
+    [
+      "absence",
+      1.103,
+      1.503
+    ],
+    [
+      "of",
+      1.583,
+      1.663
+    ],
+    [
+      "choice.",
+      1.743,
+      2.503
+    ],
+    [
+      "So",
+      2.783,
+      2.943
+    ],
+    [
+      "is",
+      3.023,
+      3.103
+    ],
+    [
+      "your",
+      3.183,
+      3.263
+    ],
+    [
+      "severance.",
+      3.343,
+      4.059
+    ]
+  ],
+  "trimmed_lead_s": 0.017
+}

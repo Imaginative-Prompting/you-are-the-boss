@@ -1,0 +1,38 @@
+{
+  "voice": "roger",
+  "text": "Five chrome casters! Zero board oversight!",
+  "seconds": 3.945,
+  "words": [
+    [
+      "Five",
+      0.256,
+      0.576
+    ],
+    [
+      "chrome",
+      0.736,
+      1.056
+    ],
+    [
+      "casters!",
+      1.136,
+      2.096
+    ],
+    [
+      "Zero",
+      2.336,
+      2.656
+    ],
+    [
+      "board",
+      2.816,
+      3.056
+    ],
+    [
+      "oversight!",
+      3.136,
+      3.945
+    ]
+  ],
+  "trimmed_lead_s": 0.064
+}
